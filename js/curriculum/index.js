@@ -21,7 +21,8 @@
   const allExtEntries = [
     ...(window.CurriculumExt_Lycee || []),
     ...(window.CurriculumExt_PrepaSup || []),
-    ...(window.CurriculumExt_PrepaSpe || [])
+    ...(window.CurriculumExt_PrepaSpe || []),
+    ...(window.CurriculumExt_V13 || [])
   ];
   for (const entry of allExtEntries) {
     const targetYear = window.CURRICULUM.find((y) => y.id === entry.yearId);

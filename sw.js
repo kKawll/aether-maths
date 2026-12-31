@@ -1,5 +1,5 @@
-// Offline-capable Service Worker for AetherMaths PWA (v1.2)
-const CACHE_NAME = "aethermaths-v1.2";
+// Offline-capable Service Worker for AetherMaths PWA (v1.3)
+const CACHE_NAME = "aethermaths-v1.3";
 
 const PRECACHE_ASSETS = [
   "./",
@@ -22,6 +22,7 @@ const PRECACHE_ASSETS = [
   "./js/curriculum/lycee-ext.js",
   "./js/curriculum/prepa-sup-ext.js",
   "./js/curriculum/prepa-spe-ext.js",
+  "./js/curriculum/ext-v13.js",
   "./js/curriculum/cours-details-1.js",
   "./js/curriculum/cours-details-2.js",
   "./js/curriculum/index.js",
