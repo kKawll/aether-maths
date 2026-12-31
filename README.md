@@ -1,4 +1,4 @@
-# AetherMaths — v1.1 (PWA PC & Mobile)
+# AetherMaths — v1.2 (Programme complet 82 chapitres · PWA)
 
 Application web installable (**PWA**) d'apprentissage des **Mathématiques** conforme au programme français, de la **Seconde jusqu'aux Classes Préparatoires (MPSI, PCSI, MP, PC, PSI)**, avec rendu **LaTeX (KaTeX)** intégral et **mode hors-ligne**.
 
@@ -10,10 +10,10 @@ Application web installable (**PWA**) d'apprentissage des **Mathématiques** con
 - **iPhone / iPad (Safari)** : ouvre le lien puis **Partager → Sur l'écran d'accueil**.
 - **Mode hors-ligne** : une fois ouverte une première fois, l'appli fonctionne même sans connexion internet grâce au Service Worker (`sw.js`).
 
-## Fonctionnalités principales (v1.0)
-- **Programme complet (39 chapitres)** :
-  - **Lycée (24 chapitres)** : Seconde, Première Spé, Terminale Spé, Terminale Maths Expertes.
-  - **Prépa (15 chapitres)** : Sup (**MPSI**, **PCSI**) et Spé (**MP**, **PC**, **PSI**).
+## Fonctionnalités principales (v1.2)
+- **Programme complet (82 chapitres alignés sur Sésamath, La Martinière MPSI, Monier PCSI, MP4 et Demeslay PC/PSI)** :
+  - **Lycée (32 chapitres)** : Seconde (10), Première Spé (8), Terminale Spé (10), Terminale Maths Expertes (4).
+  - **Prépa (50 chapitres)** : Sup (**MPSI** 10, **PCSI** 10) et Spé (**MP** 10, **PC** 10, **PSI** 10).
 - **Parcours pédagogique par chapitre** : cours détaillé + astuces/pièges + exemple résolu pas à pas → série de **10 exercices** (validation ≥ 80 %) → **test de conclusion** pour valider le chapitre à 100 %.
 - **📐 Démonstrations exigibles** (Maths Expertes & Prépa) : 36 démonstrations rigoureuses pas à pas intégrées dans le Cours et dans l'Espace Révision.
 - **Espace Révision complet** : **Flashcards**, **QCM Flash**, **Cartes Mentales**, **Fiches de révision**, **Rédaction attendue en DS/Concours** et **Démonstrations**.

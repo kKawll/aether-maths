@@ -17,6 +17,23 @@
 
   window.CURRICULUM = [...lyceeYears, ...prepaYears];
 
+  // Merge extended curriculum chapters cleanly into their matching year & theme
+  const allExtEntries = [
+    ...(window.CurriculumExt_Lycee || []),
+    ...(window.CurriculumExt_PrepaSup || []),
+    ...(window.CurriculumExt_PrepaSpe || [])
+  ];
+  for (const entry of allExtEntries) {
+    const targetYear = window.CURRICULUM.find((y) => y.id === entry.yearId);
+    if (!targetYear) continue;
+    const targetTheme =
+      targetYear.themes.find((t) => t.id === entry.themeId) || targetYear.themes[0];
+    if (!targetTheme) continue;
+    if (!targetTheme.chapters.some((c) => c.id === entry.chapter.id)) {
+      targetTheme.chapters.push(entry.chapter);
+    }
+  }
+
   const detailsMap = Object.assign({}, window.COURS_DETAILS_1 || {}, window.COURS_DETAILS_2 || {});
   const chapterMap = {};
   const orderedChapters = [];

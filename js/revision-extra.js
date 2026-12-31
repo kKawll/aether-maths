@@ -416,14 +416,79 @@
     return REDACTIONS["2nde-ensembles"];
   }
 
-  // Patch window.RevisionAPI to support Prépa chapters + getFiche + getRedaction
+  // Auto-generate Flashcards, MCQs & Mind Map for extended chapters not hardcoded in revision-data.js / PREPA_REV
+  const autoRevCache = {};
+  function buildAutoRevision(chapter) {
+    if (autoRevCache[chapter.id]) return autoRevCache[chapter.id];
+    const sec = chapter.sections[0];
+    const exs = (sec && sec.exercises) || [];
+    const flashcards = [
+      {
+        q: { fr: `Quelle est la formule ou propriété centrale du chapitre « ${chapter.title.fr} » ?`, en: `Core theorem/formula of "${chapter.title.en}"?` },
+        a: { fr: (sec && sec.formula) || chapter.subtitle.fr, en: (sec && sec.formula) || chapter.subtitle.en }
+      },
+      {
+        q: { fr: "Quel est le piège classique ou réflexe clé à retenir en DS / colle ?", en: "Key exam reflex or pitfall to remember?" },
+        a: (sec && sec.tip) || chapter.subtitle
+      },
+      ...exs.slice(0, 3).map((e) => ({
+        q: e.question,
+        a: { fr: `**Réponse :** ${e.solution.fr} — *Méthode :* ${e.hint.fr}`, en: `**Answer:** ${e.solution.en} — *Hint:* ${e.hint.en}` }
+      }))
+    ];
+
+    const mcqs = exs.slice(0, 4).map((e, idx) => {
+      const correctAns = e.answers[0];
+      const num = parseFloat(String(correctAns).replace(",", "."));
+      if (!isNaN(num) && /^-?\d+([.,]\d+)?$/.test(String(correctAns).trim())) {
+        const d1 = num === 0 ? 1 : Number((num * 2).toPrecision(3));
+        const d2 = num === 0 ? -1 : Number((num + (num >= 0 ? 1 : -1)).toPrecision(3));
+        const d3 = num === 0 ? 2 : Number((-num).toPrecision(3));
+        const uniq = [String(correctAns).replace(",", ".")];
+        for (const cand of [String(d1), String(d2), String(d3), String(num + 2), String(num + 3)]) {
+          if (!uniq.includes(cand) && uniq.length < 4) uniq.push(cand);
+        }
+        const raw = uniq.map((v) => `$${v}$`);
+        const pos = idx % 4;
+        const opts = raw.slice();
+        const tmp = opts[0];
+        opts[0] = opts[pos];
+        opts[pos] = tmp;
+        return { q: e.question, options: opts, correct: pos, exp: e.hint };
+      }
+      return {
+        q: e.question,
+        options: [`$${correctAns}$`, "$0$", "$1$", "$-1$"],
+        correct: 0,
+        exp: e.hint
+      };
+    });
+
+    const mindmap = {
+      center: chapter.title,
+      branches: [
+        { title: { fr: "Notions clés", en: "Core Concepts" }, color: "#a855f7", nodes: [chapter.subtitle] },
+        { title: { fr: "Formules & Théorèmes", en: "Formulas & Theorems" }, color: "#38bdf8", nodes: [sec && sec.formula ? sec.formula.replace(/\$\$/g, "$") : chapter.title] },
+        { title: { fr: "Réflexe DS / Khôlle", en: "Exam Reflex" }, color: "#22c55e", nodes: [(sec && sec.tip) || chapter.subtitle] }
+      ]
+    };
+
+    autoRevCache[chapter.id] = { flashcards, mcqs, mindmap };
+    return autoRevCache[chapter.id];
+  }
+
+  // Patch window.RevisionAPI to support Prépa & extended chapters + getFiche + getRedaction
   const origGetChapterRevision = window.RevisionAPI.getChapterRevision;
   const origGetYearFlashcards = window.RevisionAPI.getYearFlashcards;
   const origGetYearMCQs = window.RevisionAPI.getYearMCQs;
+  const defaultFallbackRef = origGetChapterRevision("2nde-ensembles");
 
   window.RevisionAPI.getChapterRevision = function(chapterId) {
     if (PREPA_REV[chapterId]) return PREPA_REV[chapterId];
-    return origGetChapterRevision(chapterId);
+    const orig = origGetChapterRevision(chapterId);
+    if (chapterId === "2nde-ensembles" || orig !== defaultFallbackRef) return orig;
+    const ch = window.CurriculumAPI.getChapter(chapterId);
+    return buildAutoRevision(ch);
   };
 
   window.RevisionAPI.getYearFlashcards = function(yearId) {

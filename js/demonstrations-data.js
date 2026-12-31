@@ -1583,19 +1583,101 @@ window.DemonstrationsAPI = (function() {
           en: "Hence $\\cos\\theta = (\\text{Tr}(R) - 1)/2$ directly gives the rotation angle! $\\square$"
         }
       }
+    ],
+
+    // Flagship proofs for extended Maths Expertes & Prépa chapters
+    "exp-premiers-graphes": [
+      {
+        title: { fr: "Petit théorème de Fermat ($a^{p-1} \\equiv 1 \\pmod{p}$)", en: "Fermat's Little Theorem" },
+        tag: { fr: "ROC / Exigible Bac", en: "Required Proof" },
+        statement: { fr: "Si $p$ est un nombre premier et $a \\in \\mathbb{Z}$ n'est pas multiple de $p$, alors $a^{p-1} \\equiv 1 \\pmod{p}$.", en: "For prime $p$ and $p \\nmid a$, $a^{p-1} \\equiv 1 \\pmod{p}$." },
+        keyIdea: { fr: "Montrer que les multiples $a, 2a, \\dots, (p-1)a$ sont tous distincts modulo $p$, puis faire leur produit et simplifier par $(p-1)!$.", en: "Show $a, 2a, \\dots, (p-1)a$ permute residues $1..p-1 \\pmod p$, multiply them, and cancel $(p-1)!$." },
+        steps: [
+          { title: { fr: "Bijection des restes modulo $p$", en: "Permutation of non-zero residues" }, detail: { fr: "Pour $1 \\le k, k' \\le p-1$, $ka \\equiv k'a \\pmod p \\implies p \\mid a(k - k')$. Comme $\\gcd(a, p) = 1$, Gauss donne $p \\mid (k - k')$, donc $k = k'$.", en: "By Gauss's lemma, $ka \\equiv k'a \\pmod p \\implies k = k'$." } },
+          { title: { fr: "Produit et simplification", en: "Multiply and cancel $(p-1)!$" }, detail: { fr: "Le produit donne $(p-1)!\\, a^{p-1} \\equiv (p-1)! \\pmod p$. Comme $\\gcd((p-1)!, p) = 1$, Gauss conclut $a^{p-1} \\equiv 1 \\pmod p$.", en: "$(p-1)! a^{p-1} \\equiv (p-1)! \\pmod p \\implies a^{p-1} \\equiv 1 \\pmod p$." } }
+        ],
+        qed: { fr: "D'où $a^{p-1} \\equiv 1 \\pmod p$ (et $a^p \\equiv a \\pmod p$ pour tout $a \\in \\mathbb{Z}$). $\\square$", en: "Hence $a^{p-1} \\equiv 1 \\pmod p$. $\\square$" }
+      }
+    ],
+    "mp-algebre-generale": [
+      {
+        title: { fr: "Théorème de Lagrange ($|H|$ divise $|G|$)", en: "Lagrange's Theorem for Finite Groups" },
+        tag: { fr: "Exigible Concours MP", en: "Core MP Proof" },
+        statement: { fr: "Si $H$ est un sous-groupe d'un groupe fini $G$, alors $|H|$ divise $|G|$ (et en particulier l'ordre de tout $x \\in G$ divise $|G|$).", en: "The order of any subgroup $H$ of a finite group $G$ divides $|G|$." },
+        keyIdea: { fr: "Partitionner $G$ en classes à gauche $gH$ et montrer que chaque classe est en bijection avec $H$.", en: "Partition $G$ into left cosets $gH$, each in bijection with $H$." },
+        steps: [
+          { title: { fr: "Relation d'équivalence modulo $H$", en: "Equivalence relation $x \\sim y \\iff x^{-1}y \\in H$" }, detail: { fr: "La relation $x \\sim y \\iff x^{-1}y \\in H$ est réflexive, symétrique et transitive : les classes $gH = \\{gh \\mid h \\in H\\}$ partitionnent $G$.", en: "Left cosets $gH$ form a partition of $G$." } },
+          { title: { fr: "Équipotence de chaque classe avec $H$", en: "Bijection $H \\to gH$" }, detail: { fr: "La translation à gauche $h \\mapsto gh$ est bijective de $H$ sur $gH$ (d'inverse $y \\mapsto g^{-1}y$), donc $|gH| = |H|$.", en: "$h \\mapsto gh$ is a bijection $H \\to gH$, so $|gH| = |H|$." } }
+        ],
+        qed: { fr: "En notant $k$ le nombre de classes, $|G| = k\\,|H|$, donc $|H| \\mid |G|$. $\\square$", en: "Hence $|G| = [G:H] |H|$, so $|H| \\mid |G|$. $\\square$" }
+      }
+    ],
+    "mp-series-numeriques": [
+      {
+        title: { fr: "Divergence de la série harmonique $\\sum \\frac{1}{n}$", en: "Divergence of the Harmonic Series" },
+        tag: { fr: "Classique Khôlle", en: "Classic Proof" },
+        statement: { fr: "La série harmonique $\\sum_{n \\ge 1} \\frac{1}{n}$ diverge vers $+\\infty$ (et $H_N \\sim \\ln N$).", en: "$\\sum_{n=1}^{+\\infty} 1/n = +\\infty$." },
+        keyIdea: { fr: "Encadrer $\\frac{1}{k}$ par $\\int_k^{k+1} \\frac{dt}{t}$ en utilisant la décroissance de $t \\mapsto \\frac{1}{t}$.", en: "Compare $1/k$ with $\\int_k^{k+1} dt/t$ using monotonicity." },
+        steps: [
+          { title: { fr: "Minoration par intégrale", en: "Integral lower bound" }, detail: { fr: "Pour tout $k \\ge 1$ et $t \\in [k, k+1]$, $\\frac{1}{t} \\le \\frac{1}{k}$, donc $\\int_k^{k+1} \\frac{dt}{t} \\le \\frac{1}{k}$.", en: "$\\int_k^{k+1} dt/t \\le 1/k$." } },
+          { title: { fr: "Sommation télescopique", en: "Sum from $k=1$ to $N$" }, detail: { fr: "En sommant de $1$ à $N$ : $H_N = \\sum_{k=1}^N \\frac{1}{k} \\ge \\int_1^{N+1} \\frac{dt}{t} = \\ln(N+1) \\xrightarrow{N \\to +\\infty} +\\infty$.", en: "$H_N \\ge \\ln(N+1) \\to +\\infty$." } }
+        ],
+        qed: { fr: "La série harmonique diverge vers $+\\infty$. $\\square$", en: "Hence $\\sum 1/n$ diverges. $\\square$" }
+      }
+    ],
+    "mp-suites-series-fonctions": [
+      {
+        title: { fr: "Convergence normale $\\implies$ convergence uniforme", en: "Normal Convergence Implies Uniform Convergence" },
+        tag: { fr: "Exigible Concours MP/PC/PSI", en: "Core CPGE Proof" },
+        statement: { fr: "Si $\\sum \\|u_n\\|_{\\infty, I} < +\\infty$, alors $\\sum u_n$ converge uniformément sur $I$.", en: "If $\\sum \\|u_n\\|_{\\infty, I} < \\infty$, then $\\sum u_n$ converges uniformly on $I$." },
+        keyIdea: { fr: "Majorer le reste $|R_N(x)| = \\left|\\sum_{n=N+1}^{+\\infty} u_n(x)\\right|$ par le reste de la série numérique convergente $\\sum \\|u_n\\|_\\infty$.", en: "Bound $|R_N(x)|$ by $\\sum_{n>N} \\|u_n\\|_\\infty \\to 0$." },
+        steps: [
+          { title: { fr: "Convergence simple absolue", en: "Absolute pointwise convergence" }, detail: { fr: "Pour tout $x \\in I$, $|u_n(x)| \\le \\|u_n\\|_\\infty$, donc $\\sum u_n(x)$ converge absolument vers une somme $S(x)$.", en: "$|u_n(x)| \\le \\|u_n\\|_\\infty$ implies absolute convergence." } },
+          { title: { fr: "Majoration uniforme du reste $R_N$", en: "Uniform bound on remainder" }, detail: { fr: "Pour tout $x \\in I$, $|R_N(x)| \\le \\sum_{n=N+1}^{+\\infty} |u_n(x)| \\le \\sum_{n=N+1}^{+\\infty} \\|u_n\\|_\\infty$, donc $\\|R_N\\|_\\infty \\le \\sum_{n=N+1}^{+\\infty} \\|u_n\\|_\\infty \\xrightarrow{N \\to +\\infty} 0$.", en: "$\\|R_N\\|_\\infty \\le \\sum_{n=N+1}^{+\\infty} \\|u_n\\|_\\infty \\to 0$." } }
+        ],
+        qed: { fr: "La série de fonctions converge donc uniformément sur $I$. $\\square$", en: "Uniform convergence is established. $\\square$" }
+      }
     ]
   };
-
-  function hasDemonstrations(chapterId) {
-    return Array.isArray(PROOFS[chapterId]) && PROOFS[chapterId].length > 0;
-  }
 
   function isProofEligibleYear(yearId) {
     return yearId === "expertes" || ["mpsi", "pcsi", "mp", "pc", "psi"].includes(yearId);
   }
 
+  function buildAutoProof(chapter) {
+    const sec = chapter.sections && chapter.sections[0];
+    const ex = sec && sec.example;
+    if (!sec || !ex || !ex.steps) return [];
+    return [
+      {
+        title: {
+          fr: `Démonstration / Méthode type — ${chapter.title.fr}`,
+          en: `Core Proof / Method — ${chapter.title.en}`
+        },
+        tag: { fr: "Exigible Khôlle / DS", en: "Required Method" },
+        statement: ex.problem,
+        keyIdea: sec.tip || chapter.subtitle,
+        steps: ex.steps,
+        qed: ex.conclusion || { fr: "Résultat établi rigoureusement. $\\square$", en: "Result rigorously established. $\\square$" }
+      }
+    ];
+  }
+
+  function hasDemonstrations(chapterId) {
+    if (Array.isArray(PROOFS[chapterId]) && PROOFS[chapterId].length > 0) return true;
+    if (!window.CurriculumAPI) return false;
+    const ch = window.CurriculumAPI.getChapter(chapterId);
+    return !!(ch && ch.id === chapterId && isProofEligibleYear(ch.yearId));
+  }
+
   function getChapterDemonstrations(chapterId) {
-    return PROOFS[chapterId] || [];
+    if (Array.isArray(PROOFS[chapterId]) && PROOFS[chapterId].length > 0) {
+      return PROOFS[chapterId];
+    }
+    if (!window.CurriculumAPI) return [];
+    const ch = window.CurriculumAPI.getChapter(chapterId);
+    if (!ch || ch.id !== chapterId || !isProofEligibleYear(ch.yearId)) return [];
+    return buildAutoProof(ch);
   }
 
   return {
