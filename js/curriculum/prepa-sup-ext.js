@@ -208,14 +208,14 @@ window.CurriculumExt_PrepaSup = [
     themeId: "mpsi-analyse",
     chapter: {
       id: "mpsi-suites-continuite",
-      title: { fr: "Suites réelles, limites, continuité et dérivation (Rolle, TAF)", en: "Real Sequences, Limits, Continuity & Differentiation (Rolle, MVT)" },
-      subtitle: { fr: "Borne supérieure, suites adjacentes, Bolzano-Weierstrass, Rolle, TAF et formule de Leibniz", en: "Supremum, adjacent sequences, Bolzano-Weierstrass, Rolle, MVT & Leibniz rule" },
+      title: { fr: "Suites numériques réelles et complexes", en: "Real & Complex Numerical Sequences" },
+      subtitle: { fr: "Borne supérieure, limite monotone, suites adjacentes et Bolzano-Weierstrass", en: "Supremum, monotone convergence, adjacent sequences & Bolzano-Weierstrass" },
       sections: [
         {
-          title: { fr: "1. Suites réelles, continuité sur un segment, Rolle et TAF", en: "1. Real Sequences, Continuity on $[a,b]$, Rolle & MVT" },
+          title: { fr: "1. Propriété de la borne supérieure et convergence des suites", en: "1. Supremum Property & Sequence Convergence" },
           content: {
-            fr: "**Propriété de $\\mathbb{R}$ et suites :**\nToute partie non vide majorée de $\\mathbb{R}$ admet une **borne supérieure** $\\sup A$. Conséquences : théorème de la limite monotone, suites adjacentes ($u_n$ croissante, $v_n$ décroissante, $v_n - u_n \\to 0$ convergent vers la même limite), et **Bolzano-Weierstrass** (toute suite bornée admet une sous-suite convergente).\n\n**Continuité et dérivation :**\nToute fonction continue sur un segment $[a, b]$ est bornée et atteint ses bornes.\n- **Théorème de Rolle** : $f$ continue sur $[a,b]$, dérivable sur $]a,b[$ et $f(a)=f(b) \\implies \\exists c \\in ]a,b[,\\; f'(c) = 0$.\n- **Théorème des Accroissements Finis (TAF)** : $\\exists c \\in ]a,b[,\\; f(b) - f(a) = f'(c)(b - a)$.\n- **Inégalité des AF** : si $|f'| \\le M$ sur $I$, alors $|f(b) - f(a)| \\le M|b - a|$.\n- **Formule de Leibniz** : $(fg)^{(n)} = \\sum_{k=0}^n \\binom{n}{k} f^{(k)} g^{(n-k)}$.",
-            en: "**Completeness & Sequences:**\nEvery nonempty bounded-above subset of $\\mathbb{R}$ has a supremum, yielding monotone convergence, adjacent sequences, and Bolzano-Weierstrass.\n\n**Continuity & Differentiation:**\n- **Rolle:** $f(a)=f(b) \\implies \\exists c \\in (a,b),\\; f'(c)=0$.\n- **MVT (TAF):** $\\exists c \\in (a,b),\\; f(b)-f(a)=f'(c)(b-a)$; if $|f'| \\le M$, $|f(b)-f(a)| \\le M|b-a|$.\n- **Leibniz rule:** $(fg)^{(n)} = \\sum_{k=0}^n \\binom{n}{k} f^{(k)} g^{(n-k)}$."
+            fr: "**Propriété de $\\mathbb{R}$ et suites numériques :**\nToute partie non vide majorée de $\\mathbb{R}$ admet une **borne supérieure** $\\sup A$. Conséquences fondamentales :\n- **Théorème de la limite monotone** : toute suite réelle croissante majorée converge vers sa borne supérieure.\n- **Suites adjacentes** : si $(u_n)$ est croissante, $(v_n)$ est décroissante et $v_n - u_n \\to 0$, elles convergent vers la même limite $\\ell$ avec $u_n \\le \\ell \\le v_n$.\n- **Bolzano-Weierstrass** : toute suite bornée de $\\mathbb{R}$ ou $\\mathbb{C}$ admet une sous-suite convergente.\n- **Suites classiques** : suites arithmético-géométriques ($u_{n+1} = a u_n + b$) et récurrentes linéaires d'ordre $2$ ($r^2 - ar - b = 0$).",
+            en: "**Completeness & Sequences:**\nEvery nonempty bounded-above subset of $\\mathbb{R}$ has a supremum, yielding monotone convergence, adjacent sequences, and Bolzano-Weierstrass."
           },
           tip: {
             fr: "Attention : le théorème de Rolle et le TAF sont **FAUX** pour les fonctions à valeurs complexes (ex : $t \\mapsto e^{it}$ sur $[0, 2\\pi]$), seule l'inégalité des accroissements finis reste vraie dans $\\mathbb{C}$ !",
@@ -259,14 +259,14 @@ window.CurriculumExt_PrepaSup = [
     themeId: "mpsi-analyse",
     chapter: {
       id: "mpsi-integration-series",
-      title: { fr: "Intégration sur un segment, EDO linéaires et séries numériques", en: "Integration on a Segment, Linear ODEs & Numerical Series" },
-      subtitle: { fr: "Sommes de Riemann, IPP, EDO ordres 1 & 2, séries géométriques, Riemann et comparaison", en: "Riemann sums, IBP, 1st/2nd-order linear ODEs, geometric & Riemann series" },
+      title: { fr: "Intégration sur un segment", en: "Integration on a Closed Segment" },
+      subtitle: { fr: "Sommes de Riemann, théorème fondamental, IPP, changement de variable et Taylor avec reste intégral", en: "Riemann sums, fundamental theorem, IBP, substitution & Taylor integral remainder" },
       sections: [
         {
-          title: { fr: "1. Intégration sur $[a,b]$, EDO linéaires et séries numériques", en: "1. Integration on $[a,b]$, Linear ODEs & Series" },
+          title: { fr: "1. Intégration sur un segment $[a,b]$ et sommes de Riemann", en: "1. Integration on $[a,b]$ & Riemann Sums" },
           content: {
-            fr: "**Intégration sur un segment :**\nPour $f$ continue sur $[a, b]$ : IPP, changement de variable, inégalité de Cauchy-Schwarz et **sommes de Riemann** :\n$$\\frac{b-a}{n} \\sum_{k=0}^{n-1} f\\left(a + k\\frac{b-a}{n}\\right) \\xrightarrow{n\\to+\\infty} \\int_a^b f(t)\\,dt$$\n\n**EDO linéaires :**\nOrdre 1 : $y' + a(x)y = b(x)$ (résolution homogène $Ce^{-A(x)}$ + variation de la constante). Ordre 2 à coefficients constants : $ay'' + by' + cy = d(x)$ via l'équation caractéristique $ar^2 + br + c = 0$.\n\n**Séries numériques $\\sum u_n$ :**\nCondition nécessaire de convergence : $u_n \\to 0$ (sinon **divergence grossière**).\n- Géométrique : $\\sum_{n=0}^{+\\infty} q^n = \\frac{1}{1-q}$ ($|q| < 1$). Exponentielle : $\\sum_{n=0}^{+\\infty} \\frac{x^n}{n!} = e^x$.\n- **Riemann** : $\\sum \\frac{1}{n^\\alpha}$ converge $\\iff \\alpha > 1$. Pour $u_n, v_n \\ge 0$ : si $u_n \\sim v_n$, même nature.",
-            en: "**Integration on $[a,b]$:**\nIBP, substitution, and **Riemann sums** $\\frac{b-a}{n}\\sum f(a+k\\frac{b-a}{n}) \\to \\int_a^b f(t)\\,dt$.\n**Linear ODEs:** 1st-order via variation of parameters; 2nd-order constant-coefficient via $ar^2+br+c=0$.\n**Numerical Series:** $u_n \\to 0$ is necessary; $\\sum_{n=0}^\\infty q^n = \\frac{1}{1-q}$ ($|q|<1$), $\\sum \\frac{x^n}{n!}=e^x$, $\\sum \\frac{1}{n^\\alpha}$ converges iff $\\alpha > 1$."
+            fr: "**Intégration sur un segment $[a, b]$ :**\nPour $f$ continue par morceaux sur $[a, b]$ : linéarité, positivité, relation de Chasles, intégration par parties (IPP), changement de variable $\\mathcal{C}^1$, inégalité de Cauchy-Schwarz et **sommes de Riemann** :\n$$\\frac{b-a}{n} \\sum_{k=0}^{n-1} f\\left(a + k\\frac{b-a}{n}\\right) \\xrightarrow{n\\to+\\infty} \\int_a^b f(t)\\,dt$$\n- **Formule de Taylor avec reste intégral** : $f(b) = \\sum_{k=0}^n \\frac{f^{(k)}(a)}{k!}(b-a)^k + \\int_a^b \\frac{(b-t)^n}{n!} f^{(n+1)}(t)\\,dt$.",
+            en: "**Integration on $[a,b]$:**\nIBP, substitution, Cauchy-Schwarz, Taylor with integral remainder, and **Riemann sums** $\\frac{b-a}{n}\\sum f(a+k\\frac{b-a}{n}) \\to \\int_a^b f(t)\\,dt$."
           },
           tip: {
             fr: "Attention aux indices de départ des séries ! $\\sum_{n=0}^{+\\infty} q^n = \\frac{1}{1-q}$, mais $\\sum_{n=1}^{+\\infty} q^n = \\frac{q}{1-q}$ (premier terme divisé par $1 - q$) !",
@@ -309,14 +309,14 @@ window.CurriculumExt_PrepaSup = [
     themeId: "mpsi-algebre",
     chapter: {
       id: "mpsi-proba-euclidiens",
-      title: { fr: "Dénombrement, probabilités finies et espaces euclidiens", en: "Combinatorics, Finite Probability & Euclidean Spaces" },
-      subtitle: { fr: "Combinatoire, covariance, produit scalaire, Cauchy-Schwarz, Gram-Schmidt et projection orthogonale", en: "Combinatorics, covariance, inner product, Cauchy-Schwarz & Gram-Schmidt" },
+      title: { fr: "Dénombrement et probabilités sur un univers fini", en: "Combinatorics & Finite Probability" },
+      subtitle: { fr: "Combinatoire, binôme de Newton, lois usuelles, espérance, variance et covariance", en: "Combinatorics, binomial theorem, expectation, variance & covariance" },
       sections: [
         {
-          title: { fr: "1. Dénombrement, probabilités finies et géométrie euclidienne", en: "1. Combinatorics, Finite Probability & Euclidean Geometry" },
+          title: { fr: "1. Dénombrement, probabilités finies et variables aléatoires", en: "1. Combinatorics, Finite Probability & Random Variables" },
           content: {
-            fr: "**Dénombrement et probabilités sur un univers fini :**\nCombinaisons $\\binom{n}{p} = \\frac{n!}{p!(n-p)!}$, somme $\\sum_{k=0}^n \\binom{n}{k} = 2^n$. Pour deux variables aléatoires finies $X, Y$ : **covariance** $\\text{Cov}(X, Y) = E(XY) - E(X)E(Y)$ (nulle dès que $X$ et $Y$ sont indépendantes) et $V(X+Y) = V(X) + V(Y) + 2\\text{Cov}(X,Y)$.\n\n**Espaces euclidiens :**\nUn espace vectoriel réel de dimension finie muni d'un produit scalaire $\\langle \\cdot, \\cdot \\rangle$ vérifie :\n- **Cauchy-Schwarz** : $|\\langle x, y \\rangle| \\le \\|x\\| \\|y\\|$ (égalité ssi $x, y$ liés).\n- **Base orthonormée (BON)** : obtenue par le **procédé de Gram-Schmidt**.\n- **Projection orthogonale** sur $F$ de BON $(e_1,\\dots,e_p)$ : $p_F(x) = \\sum_{i=1}^p \\langle x, e_i \\rangle e_i$, et $\\dim F + \\dim F^\\perp = \\dim E$.",
-            en: "**Combinatorics & Finite Probability:**\nBinomial coefficients $\\binom{n}{p}$, $\\sum \\binom{n}{k} = 2^n$, covariance $\\text{Cov}(X,Y) = E(XY) - E(X)E(Y)$ ($0$ if independent).\n\n**Euclidean Spaces:**\nInner product $\\langle x, y \\rangle$, Cauchy-Schwarz $|\\langle x,y\\rangle| \\le \\|x\\|\\|y\\|$, Gram-Schmidt orthonormalization, orthogonal projection $p_F(x) = \\sum \\langle x, e_i\\rangle e_i$, and $\\dim F + \\dim F^\\perp = \\dim E$."
+            fr: "**Dénombrement et probabilités sur un univers fini :**\nCombinaisons $\\binom{n}{p} = \\frac{n!}{p!(n-p)!}$, formule de Pascal, somme $\\sum_{k=0}^n \\binom{n}{k} = 2^n$ et binôme de Newton. Probabilités conditionnelles, formule des probabilités totales et formule de Bayes.\n\n**Variables aléatoires finies :**\nEspérance linéaire $E(aX+bY) = aE(X)+bE(Y)$, formule de Koenig-Huygens $V(X) = E(X^2) - E(X)^2$, **covariance** $\\text{Cov}(X, Y) = E(XY) - E(X)E(Y)$ (nulle dès que $X$ et $Y$ sont indépendantes) et $V(X+Y) = V(X) + V(Y) + 2\\text{Cov}(X,Y)$.",
+            en: "**Combinatorics & Finite Probability:**\nBinomial coefficients $\\binom{n}{p}$, $\\sum \\binom{n}{k} = 2^n$, conditional probability, Bayes' formula, Koenig-Huygens $V(X) = E(X^2) - E(X)^2$, and covariance $\\text{Cov}(X,Y) = E(XY) - E(X)E(Y)$."
           },
           tip: {
             fr: "Dans une BON $(e_1, \\dots, e_p)$ de $F$, la formule $p_F(x) = \\sum \\langle x, e_i \\rangle e_i$ n'est valable QUE si la base est **orthonormée** (norme $1$ ET orthogonale) !",
@@ -362,14 +362,14 @@ window.CurriculumExt_PrepaSup = [
     themeId: "pcsi-analyse",
     chapter: {
       id: "pcsi-complexes-fonctions",
-      title: { fr: "Nombres complexes, fonctions usuelles et trigonométrie", en: "Complex Numbers, Elementary Functions & Trigonometry" },
-      subtitle: { fr: "Exponentielle complexe, fonctions circulaires réciproques ($\\arcsin, \\arccos, \\arctan$) et hyperboliques", en: "Complex exponential, inverse trig ($\\arcsin, \\arccos, \\arctan$) & hyperbolic functions" },
+      title: { fr: "Nombres complexes et trigonométrie", en: "Complex Numbers & Trigonometry" },
+      subtitle: { fr: "Exponentielle complexe, formules d'Euler/Moivre, racines $n$-ièmes et géométrie plane", en: "Complex exponential, Euler/Moivre formulas, $n$-th roots & plane geometry" },
       sections: [
         {
-          title: { fr: "1. Complexes, fonctions circulaires réciproques et hyperboliques", en: "1. Complex Numbers, Inverse Trig & Hyperbolic Functions" },
+          title: { fr: "1. Forme exponentielle, formules d'Euler et racines $n$-ièmes", en: "1. Exponential Form, Euler's Formulas & $n$-th Roots" },
           content: {
-            fr: "**Fonctions circulaires réciproques :**\n- $\\arcsin : [-1, 1] \\to [-\\frac{\\pi}{2}, \\frac{\\pi}{2}]$, dérivée $\\frac{1}{\\sqrt{1-x^2}}$ sur $]-1, 1[$.\n- $\\arccos : [-1, 1] \\to [0, \\pi]$, dérivée $-\\frac{1}{\\sqrt{1-x^2}}$, et $\\forall x \\in [-1, 1],\\; \\arcsin(x) + \\arccos(x) = \\frac{\\pi}{2}$.\n- $\\arctan : \\mathbb{R} \\to ]-\\frac{\\pi}{2}, \\frac{\\pi}{2}[$, dérivée $\\arctan'(x) = \\frac{1}{1+x^2}$ ; $\\arctan(x) + \\arctan(1/x) = \\frac{\\pi}{2}$ pour $x > 0$.\n\n**Fonctions hyperboliques et complexes :**\n$$\\cosh(x) = \\frac{e^x + e^{-x}}{2} \\; ; \\; \\sinh(x) = \\frac{e^x - e^{-x}}{2} \\; ; \\; \\cosh^2(x) - \\sinh^2(x) = 1$$\nOn a $\\cosh' = \\sinh$, $\\sinh' = \\cosh$, et les formules d'Euler relient $\\cos, \\sin$ à $e^{i\\theta}$.",
-            en: "**Inverse Trig Functions:**\n$\\arcsin : [-1,1] \\to [-\\frac{\\pi}{2},\\frac{\\pi}{2}]$, $\\arccos : [-1,1] \\to [0,\\pi]$ with $\\arcsin x + \\arccos x = \\frac{\\pi}{2}$, and $\\arctan : \\mathbb{R} \\to (-\\frac{\\pi}{2},\\frac{\\pi}{2})$ with $\\arctan'(x) = \\frac{1}{1+x^2}$.\n\n**Hyperbolic Functions:**\n$\\cosh x = \\frac{e^x+e^{-x}}{2}$, $\\sinh x = \\frac{e^x-e^{-x}}{2}$, satisfying $\\cosh^2 x - \\sinh^2 x = 1$."
+            fr: "**Exponentielle complexe et trigonométrie :**\nTout complexe non nul s'écrit $z = r e^{i\\theta}$ ($r = |z| > 0$). Les **formules d'Euler** donnent $\\cos\\theta = \\frac{e^{i\\theta}+e^{-i\\theta}}{2}$ et $\\sin\\theta = \\frac{e^{i\\theta}-e^{-i\\theta}}{2i}$ (linéarisation), et la **formule de Moivre** $(\\cos\\theta + i\\sin\\theta)^n = \\cos(n\\theta) + i\\sin(n\\theta)$.\n\n**Racines $n$-ièmes de l'unité $\\mathbb{U}_n$ :**\nLes solutions de $z^n = 1$ sont les $\\omega_k = e^{2ik\\pi/n}$ ($0 \\le k \\le n-1$), de somme nulle pour $n \\ge 2$. La technique de l'**angle moitié** factorise $e^{ia} + e^{ib} = 2\\cos\\left(\\frac{a-b}{2}\\right)e^{i(a+b)/2}$.",
+            en: "**Complex Exponential & Trigonometry:**\n$z = re^{i\\theta}$, Euler's formulas, De Moivre's formula, $n$-th roots of unity $e^{2ik\\pi/n}$, and half-angle factoring $e^{ia}+e^{ib} = 2\\cos(\\frac{a-b}{2})e^{i(a+b)/2}$."
           },
           tip: {
             fr: "Attention aux ensembles d'arrivée : $\\arcsin(\\sin x)$ ne vaut $x$ QUE si $x \\in [-\\frac{\\pi}{2}, \\frac{\\pi}{2}]$ ! Et pour $\\cosh^2 x - \\sinh^2 x = 1$, c'est un signe **MOINS** (contrairement au cercle).",
@@ -413,14 +413,14 @@ window.CurriculumExt_PrepaSup = [
     themeId: "pcsi-analyse",
     chapter: {
       id: "pcsi-suites-analyse",
-      title: { fr: "Suites numériques, continuité et théorème des accroissements finis", en: "Numerical Sequences, Continuity & Mean Value Theorem" },
-      subtitle: { fr: "Suites arithmético-géométriques, récurrentes $u_{n+1}=f(u_n)$, TVI, Rolle et TAF", en: "Arithmetic-geometric & recursive sequences, IVT, Rolle & Mean Value Theorem" },
+      title: { fr: "Suites numériques et continuité", en: "Numerical Sequences & Continuity" },
+      subtitle: { fr: "Suites arithmético-géométriques, récurrentes $u_{n+1}=f(u_n)$, suites adjacentes et TVI", en: "Arithmetic-geometric & recursive sequences, adjacent sequences & IVT" },
       sections: [
         {
-          title: { fr: "1. Suites classiques, continuité et théorème des accroissements finis", en: "1. Classical Sequences, Continuity & MVT" },
+          title: { fr: "1. Suites classiques, convergence et continuité sur un segment", en: "1. Classical Sequences, Convergence & Continuity" },
           content: {
-            fr: "**Suites classiques :**\n- **Arithmético-géométrique** $u_{n+1} = a u_n + b$ ($a \\neq 1$) : chercher le point fixe $\\ell = a\\ell + b$, puis $v_n = u_n - \\ell$ est géométrique de raison $a$.\n- **Récurrente linéaire d'ordre 2** $u_{n+2} = au_{n+1} + bu_n$ : équation caractéristique $r^2 - ar - b = 0$.\n- **Convergence** : théorème de la limite monotone, suites adjacentes, croissances comparées ($\\ln n \\ll n^\\alpha \\ll q^n \\ll n! \\ll n^n$).\n\n**Continuité et dérivation :**\nThéorème des Valeurs Intermédiaires, théorème de la bijection, théorème de Rolle et **Théorème des Accroissements Finis** ($f(b) - f(a) = f'(c)(b - a)$). Si $|f'| \\le k < 1$ sur un intervalle stable contenant le point fixe $\\ell$, alors $|u_{n+1} - \\ell| \\le k |u_n - \\ell|$, d'où $u_n \\to \\ell$ géométriquement.",
-            en: "**Classical Sequences:**\nArithmetic-geometric $u_{n+1}=au_n+b$ via fixed point $\\ell = \\frac{b}{1-a}$; 2nd-order linear recurrence via $r^2-ar-b=0$; growth hierarchy $\\ln n \\ll n^\\alpha \\ll q^n \\ll n!$.\n\n**Continuity & MVT:**\nIVT, Rolle, and MVT: if $|f'| \\le k < 1$ with fixed point $\\ell$, then $|u_{n+1}-\\ell| \\le k|u_n-\\ell| \\implies u_n \\to \\ell$."
+            fr: "**Suites classiques :**\n- **Arithmético-géométrique** $u_{n+1} = a u_n + b$ ($a \\neq 1$) : chercher le point fixe $\\ell = a\\ell + b$, puis $v_n = u_n - \\ell$ est géométrique de raison $a$.\n- **Récurrente linéaire d'ordre 2** $u_{n+2} = au_{n+1} + bu_n$ : équation caractéristique $r^2 - ar - b = 0$.\n- **Convergence** : théorème de la limite monotone, suites adjacentes, croissances comparées ($\\ln n \\ll n^\\alpha \\ll q^n \\ll n! \\ll n^n$).\n\n**Continuité sur un intervalle :**\nThéorème des Valeurs Intermédiaires (TVI), théorème de la bijection (monotonie stricte) et théorème des bornes atteintes sur un segment $[a, b]$. Si $u_{n+1} = f(u_n)$ converge vers $\\ell$ avec $f$ continue en $\\ell$, alors $f(\\ell) = \\ell$.",
+            en: "**Classical Sequences & Continuity:**\nArithmetic-geometric $u_{n+1}=au_n+b$, 2nd-order linear recurrences via $r^2-ar-b=0$, growth hierarchy $\\ln n \\ll n^\\alpha \\ll q^n \\ll n!$, IVT, and fixed-point continuity $f(\\ell)=\\ell$."
           },
           tip: {
             fr: "Pour étudier $u_{n+1} = f(u_n)$ quand $|f'| \\le k < 1$, applique l'inégalité des accroissements finis entre $u_n$ et $\\ell$ : tu prouves en 2 lignes que $|u_n - \\ell| \\le k^n |u_0 - \\ell| \\to 0$ !",
@@ -615,14 +615,14 @@ window.CurriculumExt_PrepaSup = [
     themeId: "pcsi-analyse",
     chapter: {
       id: "pcsi-integration-series",
-      title: { fr: "Intégration sur un segment et séries numériques", en: "Integration on a Segment & Numerical Series" },
-      subtitle: { fr: "Théorème fondamental, IPP, changement de variable, sommes de Riemann et séries à termes positifs", en: "Fundamental theorem, IBP, substitution, Riemann sums & positive series" },
+      title: { fr: "Intégration sur un segment", en: "Integration on a Closed Segment" },
+      subtitle: { fr: "Théorème fondamental, IPP, changement de variable et sommes de Riemann", en: "Fundamental theorem, IBP, substitution & Riemann sums" },
       sections: [
         {
-          title: { fr: "1. Intégration sur $[a,b]$ et convergence des séries numériques", en: "1. Integration on $[a,b]$ & Convergence of Series" },
+          title: { fr: "1. Calcul intégral sur un segment $[a,b]$ et sommes de Riemann", en: "1. Integration on $[a,b]$ & Riemann Sums" },
           content: {
-            fr: "**Calcul intégral sur un segment $[a, b]$ :**\nPour $f$ continue sur $[a, b]$, $F(x) = \\int_a^x f(t)\\,dt$ est l'unique primitive de $f$ nulle en $a$ ($F'(x) = f(x)$ ; plus généralement, $\\frac{d}{dx}\\int_a^{u(x)} f(t)\\,dt = u'(x) f(u(x))$). Outils majeurs : intégration par parties, changement de variable $u = \\varphi(t)$ (sans oublier de **changer les bornes**), et sommes de Riemann.\n\n**Séries numériques $\\sum u_n$ :**\nUne série converge si la suite des sommes partielles $S_N = \\sum_{n=0}^N u_n$ admet une limite finie.\n- Si $u_n \\nrightarrow 0$, la série **diverge grossièrement**.\n- Séries de référence : géométriques $\\sum q^n$ ($|q|<1$), exponentielle $\\sum \\frac{x^n}{n!} = e^x$, Riemann $\\sum \\frac{1}{n^\\alpha}$ ($\\alpha > 1$), télescopiques.\n- Pour $u_n, v_n \\ge 0$ : comparaison ($u_n \\le v_n$) et équivalents ($u_n \\sim v_n$).",
-            en: "**Integration on $[a,b]$:**\n$\\frac{d}{dx}\\int_a^{u(x)} f(t)\\,dt = u'(x)f(u(x))$, IBP, substitution (always update bounds!), and Riemann sums.\n\n**Numerical Series:**\nConvergence of $S_N = \\sum_{n=0}^N u_n$ requires $u_n \\to 0$. Reference series: geometric ($|q|<1$), exponential, Riemann ($\\alpha > 1$), telescoping, plus comparison & equivalence tests for positive terms."
+            fr: "**Calcul intégral sur un segment $[a, b]$ :**\nPour $f$ continue sur $[a, b]$, $F(x) = \\int_a^x f(t)\\,dt$ est l'unique primitive de $f$ nulle en $a$ ($F'(x) = f(x)$ ; plus généralement, $\\frac{d}{dx}\\int_a^{u(x)} f(t)\\,dt = u'(x) f(u(x))$). Outils majeurs : intégration par parties (IPP), changement de variable $u = \\varphi(t)$ (sans oublier de **changer les bornes**), inégalité de Cauchy-Schwarz et **sommes de Riemann** :\n$$\\frac{b-a}{n}\\sum_{k=0}^{n-1} f\\left(a + k\\frac{b-a}{n}\\right) \\xrightarrow{n\\to+\\infty} \\int_a^b f(t)\\,dt.$$",
+            en: "**Integration on $[a,b]$:**\n$\\frac{d}{dx}\\int_a^{u(x)} f(t)\\,dt = u'(x)f(u(x))$, IBP, substitution (always update bounds!), Cauchy-Schwarz, and Riemann sums."
           },
           tip: {
             fr: "Attention : $u_n \\to 0$ ne prouve JAMAIS la convergence ! Contre-exemple fondamental : la série harmonique $\\sum \\frac{1}{n}$ diverge bien que $\\frac{1}{n} \\to 0$.",

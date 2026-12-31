@@ -579,8 +579,8 @@ window.CURRICULUM_SECONDE = {
       chapters: [
         {
           id: "2nde-fonctions-generalites",
-          title: { fr: "Généralités sur les fonctions, variations et extremums", en: "Functions, Monotonicity & Extrema" },
-          subtitle: { fr: "Images, antécédents, courbe représentative et variations", en: "Images, preimages, graphs & monotonicity" },
+          title: { fr: "Généralités sur les fonctions (courbes et lectures graphiques)", en: "Functions: Images, Preimages & Graphs" },
+          subtitle: { fr: "Domaine de définition, images, antécédents et courbe représentative", en: "Domain, images, preimages & function graphs" },
           sections: [
             {
               title: { fr: "1. Image, antécédent et domaine de définition", en: "1. Image, Preimage & Domain" },

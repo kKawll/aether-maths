@@ -67,8 +67,8 @@ window.CURRICULUM_MP = {
       chapters: [
         {
           id: "mp-series-entieres",
-          title: { fr: "Séries numériques et séries entières", en: "Numerical Series & Power Series" },
-          subtitle: { fr: "Riemann, d'Alembert et rayon de convergence $R$", en: "Riemann series, ratio test & radius of convergence $R$" },
+          title: { fr: "Séries entières et rayon de convergence", en: "Power Series & Radius of Convergence" },
+          subtitle: { fr: "Rayon $R$, règle de d'Alembert et développements en série entière", en: "Radius $R$, ratio test & classic power series expansions" },
           sections: [
             {
               title: { fr: "1. Séries de référence et rayon de convergence", en: "1. Reference Series & Radius of Convergence" },
@@ -283,8 +283,8 @@ window.CURRICULUM_PC = {
       chapters: [
         {
           id: "pc-diag-sym",
-          title: { fr: "Diagonalisation et matrices symétriques", en: "Diagonalization & Symmetric Matrices" },
-          subtitle: { fr: "Spectre, diagonalisation et puissances $A^n$", en: "Spectrum, diagonalization & powers $A^n$" },
+          title: { fr: "Espaces euclidiens et endomorphismes symétriques (théorème spectral)", en: "Euclidean Spaces & Symmetric Matrices (Spectral Theorem)" },
+          subtitle: { fr: "Matrices symétriques réelles, diagonalisation orthogonale et puissances $A^n$", en: "Real symmetric matrices, orthogonal diagonalization & powers $A^n$" },
           sections: [
             {
               title: { fr: "1. Diagonalisation et calcul de $A^n$", en: "1. Diagonalization & Matrix Powers $A^n$" },
@@ -346,8 +346,8 @@ window.CURRICULUM_PSI = {
       chapters: [
         {
           id: "psi-sys-diff",
-          title: { fr: "Réduction et systèmes différentiels $X' = AX$", en: "Matrix Reduction & Differential Systems $X' = AX$" },
-          subtitle: { fr: "Diagonalisation, découplage et stabilité exponentielle", en: "Diagonalization, decoupling & stability" },
+          title: { fr: "Équations et systèmes différentiels linéaires $X' = AX$", en: "Linear Differential Equations & Systems $X' = AX$" },
+          subtitle: { fr: "Découplage par diagonalisation, solutions exponentielles et stabilité", en: "Decoupling via diagonalization, exponential solutions & stability" },
           sections: [
             {
               title: { fr: "1. Résoudre $X' = AX$ par diagonalisation", en: "1. Solving $X' = AX$ via Diagonalization" },
@@ -400,8 +400,8 @@ window.CURRICULUM_PSI = {
       chapters: [
         {
           id: "psi-series-entieres",
-          title: { fr: "Séries entières et intégrales impropres", en: "Power Series & Improper Integrals" },
-          subtitle: { fr: "Rayon $R$, sommes classiques et intégration terme à terme", en: "Radius $R$, classic sums & term-by-term integration" },
+          title: { fr: "Séries entières et rayon de convergence", en: "Power Series & Radius of Convergence" },
+          subtitle: { fr: "Rayon $R$, sommes classiques, dérivation et intégration terme à terme", en: "Radius $R$, classic sums & term-by-term differentiation/integration" },
           sections: [
             {
               title: { fr: "1. Séries entières et critères de convergence", en: "1. Power Series & Convergence Criteria" },

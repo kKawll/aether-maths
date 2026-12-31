@@ -392,8 +392,8 @@ window.CURRICULUM_PREMIERE = {
       chapters: [
         {
           id: "1ere-derivation",
-          title: { fr: "Dérivation : nombre dérivé, tangente et variations", en: "Differentiation: Derivatives & Tangents" },
-          subtitle: { fr: "Taux d'accroissement, règles de dérivation et étude de fonctions", en: "Difference quotients, derivative rules & monotonicity" },
+          title: { fr: "Dérivation : nombre dérivé, tangente et formules", en: "Differentiation: Derivative & Tangent Line" },
+          subtitle: { fr: "Taux d'accroissement, tangente et règles de dérivation", en: "Difference quotients, tangent line & derivative rules" },
           sections: [
             {
               title: { fr: "1. Nombre dérivé et équation de la tangente", en: "1. Derivative at a Point & Tangent Line" },
@@ -1080,8 +1080,8 @@ window.CURRICULUM_PREMIERE = {
       chapters: [
         {
           id: "1ere-proba-cond",
-          title: { fr: "Probabilités conditionnelles et variables aléatoires", en: "Conditional Probability & Random Variables" },
-          subtitle: { fr: "Probabilités totales, indépendance et espérance", en: "Law of total probability, independence & expectation" },
+          title: { fr: "Probabilités conditionnelles et indépendance", en: "Conditional Probability & Independence" },
+          subtitle: { fr: "Arbres pondérés, probabilités totales et indépendance", en: "Probability trees, law of total probability & independence" },
           sections: [
             {
               title: { fr: "1. Probabilité conditionnelle et indépendance", en: "1. Conditional Probability & Independence" },

@@ -22,7 +22,8 @@
     ...(window.CurriculumExt_Lycee || []),
     ...(window.CurriculumExt_PrepaSup || []),
     ...(window.CurriculumExt_PrepaSpe || []),
-    ...(window.CurriculumExt_V13 || [])
+    ...(window.CurriculumExt_V13 || []),
+    ...(window.CurriculumExt_V14 || [])
   ];
   for (const entry of allExtEntries) {
     const targetYear = window.CURRICULUM.find((y) => y.id === entry.yearId);

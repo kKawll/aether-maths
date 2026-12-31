@@ -305,22 +305,22 @@ window.CurriculumExt_PrepaSpe = [
     chapter: {
       id: "mp-integration-parametres",
       title: {
-        fr: "Intégrales généralisées, convergence dominée et intégrales à paramètre",
-        en: "Improper Integrals, Dominated Convergence & Parametric Integrals"
+        fr: "Intégrales dépendant d'un paramètre (continuité et dérivation)",
+        en: "Parametric Integrals (Continuity & Differentiation)"
       },
       subtitle: {
-        fr: "Critères de Riemann, intégrabilité, TCD, intégration terme à terme et règle de Leibniz",
-        en: "Riemann tests, integrability, DCT, term-by-term integration & Leibniz rule"
+        fr: "Théorèmes de continuité et de dérivation sous le signe $\\int$ (Leibniz), domination locale et transformée de Laplace",
+        en: "Continuity & Leibniz differentiation under $\\int$, local domination & Laplace transforms"
       },
       sections: [
         {
           title: {
-            fr: "1. Intégrales généralisées, TCD et théorèmes de régularité sous le signe $\\int$",
-            en: "1. Improper Integrals, Dominated Convergence & Differentiation under $\\int$"
+            fr: "1. Intégrales à paramètre $F(x) = \\int_I f(x, t)\\,dt$ : continuité et classe $\\mathcal{C}^1$",
+            en: "1. Parametric Integrals $F(x) = \\int_I f(x, t)\\,dt$: Continuity & $\\mathcal{C}^1$ Regularity"
           },
           content: {
-            fr: "**Intégrales généralisées et critères de Riemann :**\n- En $+\\infty$ : $\\int_1^{+\\infty} \\frac{dt}{t^{\\alpha}}$ converge ssi **$\\alpha > 1$**, et $\\int_0^{+\\infty} e^{-\\lambda t}\\,dt = \\frac{1}{\\lambda}$ ($\\lambda > 0$).\n- En $0^+$ : $\\int_0^1 \\frac{dt}{t^{\\alpha}}$ converge ssi **$\\alpha < 1$**.\n- Fonction Gamma : $\\Gamma(x) = \\int_0^{+\\infty} t^{x-1} e^{-t}\\,dt$ vérifie $\\Gamma(n+1) = n!$.\n\n**Théorème de convergence dominée (TCD) :**\nSi $(f_n)$ converge simplement vers $f$ sur $I$ et s'il existe une fonction intégrable $\\varphi \\ge 0$ (indépendante de $n$) telle que $\\forall n, |f_n| \\le \\varphi$, alors $\\lim_{n \\to +\\infty} \\int_I f_n(t)\\,dt = \\int_I f(t)\\,dt$.\n\n**Intégrales à paramètre $F(x) = \\int_I f(x, t)\\,dt$ :**\n- **Continuité** : $x \\mapsto f(x, t)$ continue et domination $|f(x, t)| \\le \\varphi(t)$ intégrable $\\implies F$ continue.\n- **Dérivation (Leibniz)** : $x \\mapsto f(x, t)$ de classe $\\mathcal{C}^1$ et domination $|\\frac{\\partial f}{\\partial x}(x, t)| \\le \\psi(t)$ intégrable $\\implies F$ est $\\mathcal{C}^1$ et $F'(x) = \\int_I \\frac{\\partial f}{\\partial x}(x, t)\\,dt$.",
-            en: "**Improper integrals & Riemann criteria:**\n- At $+\\infty$: $\\int_1^{+\\infty} t^{-\\alpha}\\,dt$ converges iff **$\\alpha > 1$**; $\\int_0^{+\\infty} e^{-\\lambda t}\\,dt = 1/\\lambda$ ($\\lambda > 0$).\n- At $0^+$: $\\int_0^1 t^{-\\alpha}\\,dt$ converges iff **$\\alpha < 1$**.\n- Gamma function: $\\Gamma(n+1) = \\int_0^{+\\infty} t^n e^{-t}\\,dt = n!$.\n\n**Dominated Convergence Theorem (DCT):**\nIf $f_n \\to f$ pointwise on $I$ and $|f_n(t)| \\le \\varphi(t)$ with $\\varphi$ integrable on $I$, then $\\lim \\int_I f_n = \\int_I f$.\n\n**Parametric integrals $F(x) = \\int_I f(x, t)\\,dt$:**\nDominating $|f(x,t)| \\le \\varphi(t)$ gives continuity of $F$; dominating $|\\partial_x f(x,t)| \\le \\psi(t)$ gives $F \\in \\mathcal{C}^1$ with $F'(x) = \\int_I \\partial_x f(x,t)\\,dt$."
+            fr: "**Intégrales dépendant d'un paramètre $F(x) = \\int_I f(x, t)\\,dt$ :**\n- **Continuité sous le signe $\\int$** : si $x \\mapsto f(x, t)$ est continue sur $J$, $t \\mapsto f(x, t)$ est continue par morceaux sur $I$, et s'il existe une domination intégrable $|f(x, t)| \\le \\varphi(t)$ (sur tout compact de $J$), alors $F$ est continue sur $J$.\n- **Dérivation sous le signe $\\int$ (règle de Leibniz)** : si $x \\mapsto f(x, t)$ est de classe $\\mathcal{C}^1$ sur $J$, $t \\mapsto f(x,t)$ est intégrable et s'il existe une fonction intégrable $\\psi$ (sur tout segment de $J$) telle que $\\left|\\frac{\\partial f}{\\partial x}(x, t)\\right| \\le \\psi(t)$, alors $F$ est $\\mathcal{C}^1$ sur $J$ et :\n$$F'(x) = \\int_I \\frac{\\partial f}{\\partial x}(x, t)\\,dt.$$\n*Application classique :* calcul d'intégrales par dérivation (fonction Gamma $\\Gamma(x)$, transformée de Laplace $\\int_0^{+\\infty} e^{-xt}g(t)\\,dt$, intégrale de Gauss).",
+            en: "**Parametric integrals $F(x) = \\int_I f(x, t)\\,dt$:**\nDominating $|f(x,t)| \\le \\varphi(t) \\in L^1(I)$ gives continuity of $F$; dominating $|\\partial_x f(x,t)| \\le \\psi(t) \\in L^1(I)$ on compact subintervals gives $F \\in \\mathcal{C}^1$ with $F'(x) = \\int_I \\partial_x f(x,t)\\,dt$."
           },
           tip: {
             fr: "Pour une intégrale à paramètre, on ne demande souvent une domination que sur tout segment $[a, b] \\subset J$ : cela suffit pour obtenir la continuité ou la classe $\\mathcal{C}^1$ sur l'ouvert $J$ !",
@@ -449,22 +449,22 @@ window.CurriculumExt_PrepaSpe = [
     chapter: {
       id: "mp-proba-calcdiff",
       title: {
-        fr: "Probabilités discrètes infinies, fonctions génératrices et calcul différentiel",
-        en: "Discrete Infinite Probability, Generating Functions & Differential Calculus"
+        fr: "Calcul différentiel (différentielle, gradient, règle de la chaîne et extrema)",
+        en: "Multivariable Differential Calculus (Gradient, Chain Rule & Extrema)"
       },
       subtitle: {
-        fr: "Lois $\\mathcal{G}(p)$ et $\\mathcal{P}(\\lambda)$, $G_X(t)$, inégalités de concentration, gradient et hessienne",
-        en: "Geometric & Poisson laws, PGF $G_X(t)$, concentration bounds, gradient & Hessian"
+        fr: "Dérivées partielles, matrice jacobienne, théorème de Schwarz, hessienne et points critiques",
+        en: "Partial derivatives, Jacobian matrix, Schwarz's theorem, Hessian & critical points"
       },
       sections: [
         {
           title: {
-            fr: "1. Probabilités dénombrables, $G_X(t)$ et différentielle des fonctions de plusieurs variables",
-            en: "1. Countable Probability, Generating Functions $G_X(t)$ & Multivariable Calculus"
+            fr: "1. Différentielle, gradient, matrice hessienne et recherche d'extrema",
+            en: "1. Differential, Gradient, Hessian Matrix & Extrema"
           },
           content: {
-            fr: "**Lois discrètes infinies et fonctions génératrices :**\n- **Loi géométrique** $X \\sim \\mathcal{G}(p)$ sur $\\mathbb{N}^*$ : $P(X = k) = p(1-p)^{k-1}$, $\\mathbb{E}[X] = \\frac{1}{p}$, $V(X) = \\frac{1-p}{p^2}$.\n- **Loi de Poisson** $X \\sim \\mathcal{P}(\\lambda)$ sur $\\mathbb{N}$ : $P(X = k) = e^{-\\lambda} \\frac{\\lambda^k}{k!}$, $\\mathbb{E}[X] = V(X) = \\lambda$.\n- **Fonction génératrice** : $G_X(t) = \\mathbb{E}[t^X] = \\sum_{n=0}^{+\\infty} P(X=n)t^n$ ($R \\ge 1$). On a $G_X(1) = 1$, $G_X'(1) = \\mathbb{E}[X]$, $G_X''(1) = \\mathbb{E}[X(X-1)]$, et $G_{X+Y} = G_X G_Y$ si $X \\perp Y$.\n- **Markov & Bienaymé-Tchebychev** : $P(X \\ge a) \\le \\frac{\\mathbb{E}[X]}{a}$ ($X \\ge 0$) et $P(|X - \\mathbb{E}[X]| \\ge \\varepsilon) \\le \\frac{V(X)}{\\varepsilon^2}$.\n\n**Calcul différentiel sur $\\mathbb{R}^n$ :**\nSi $f : U \\subset \\mathbb{R}^n \\to \\mathbb{R}$ est différentiable en $a$, $df(a) \\cdot h = \\langle \\nabla f(a), h \\rangle = \\sum_{i=1}^n \\frac{\\partial f}{\\partial x_i}(a) h_i$. Si $f \\in \\mathcal{C}^2$, le **théorème de Schwarz** assure que la matrice hessienne $H_f(a) = \\left(\\frac{\\partial^2 f}{\\partial x_i \\partial x_j}(a)\\right)$ est symétrique.",
-            en: "**Infinite discrete laws & generating functions:**\n- **Geometric** $X \\sim \\mathcal{G}(p)$ on $\\mathbb{N}^*$: $\\mathbb{E}[X] = 1/p$, $V(X) = (1-p)/p^2$.\n- **Poisson** $X \\sim \\mathcal{P}(\\lambda)$ on $\\mathbb{N}$: $\\mathbb{E}[X] = V(X) = \\lambda$.\n- **PGF:** $G_X(t) = \\sum_{n=0}^{+\\infty} P(X=n)t^n$ satisfies $G_X(1) = 1$, $G_X'(1) = \\mathbb{E}[X]$, and $G_{X+Y} = G_X G_Y$ for independent $X, Y$.\n- **Markov & Chebyshev:** $P(X \\ge a) \\le \\mathbb{E}[X]/a$ ($X \\ge 0$) and $P(|X - \\mathbb{E}[X]| \\ge \\varepsilon) \\le V(X)/\\varepsilon^2$.\n\n**Multivariable differential calculus:**\n$df(a)\\cdot h = \\langle \\nabla f(a), h \\rangle$. For $f \\in \\mathcal{C}^2$, **Schwarz's theorem** guarantees that the Hessian matrix $H_f(a)$ is symmetric."
+            fr: "**Calcul différentiel sur $\\mathbb{R}^n$ :**\nUne fonction $f : U \\subset \\mathbb{R}^n \\to \\mathbb{R}$ est **différentiable** en $a \\in U$ s'il existe une forme linéaire $df(a)$ telle que $f(a + h) = f(a) + df(a)\\cdot h + o(\\|h\\|)$, avec :\n$$df(a) \\cdot h = \\langle \\nabla f(a), h \\rangle = \\sum_{i=1}^n \\frac{\\partial f}{\\partial x_i}(a)\\, h_i.$$\n- **Règle de la chaîne** : si $\\gamma : I \\to U$ est dérivable, $(f \\circ \\gamma)'(t) = \\langle \\nabla f(\\gamma(t)), \\gamma'(t) \\rangle$.\n- **Théorème de Schwarz ($f \\in \\mathcal{C}^2$)** : $\\frac{\\partial^2 f}{\\partial x_i \\partial x_j} = \\frac{\\partial^2 f}{\\partial x_j \\partial x_i}$, donc la matrice hessienne $H_f(a)$ est **symétrique**.\n- **Extrema locaux** : en un extremum local intérieur, $\\nabla f(a) = 0$ (point critique) ; le signe des valeurs propres de $H_f(a)$ détermine la nature du point critique (minimum local si $H_f(a) > 0$, maximum si $H_f(a) < 0$, point selle si valeurs propres de signes opposés).",
+            en: "**Multivariable differential calculus:**\n$df(a)\\cdot h = \\langle \\nabla f(a), h \\rangle$; chain rule $(f\\circ\\gamma)'(t) = \\langle \\nabla f(\\gamma(t)), \\gamma'(t) \\rangle$. For $f \\in \\mathcal{C}^2$, **Schwarz's theorem** makes the Hessian $H_f(a)$ symmetric; its eigenvalues classify critical points ($\\nabla f(a) = 0$)."
           },
           tip: {
             fr: "Si $X \\sim \\mathcal{P}(\\lambda)$ et $Y \\sim \\mathcal{P}(\\mu)$ sont indépendantes, multiplie leurs fonctions génératrices : $G_{X+Y}(t) = e^{\\lambda(t-1)} e^{\\mu(t-1)} = e^{(\\lambda+\\mu)(t-1)}$, donc $X + Y \\sim \\mathcal{P}(\\lambda + \\mu)$ en 1 ligne !",
@@ -1199,22 +1199,22 @@ window.CurriculumExt_PrepaSpe = [
     chapter: {
       id: "psi-series-fonctions",
       title: {
-        fr: "Séries numériques et séries de fonctions",
-        en: "Numerical Series & Series of Functions"
+        fr: "Suites et séries de fonctions (convergence uniforme et normale)",
+        en: "Sequences & Series of Functions (Uniform & Normal Convergence)"
       },
       subtitle: {
-        fr: "Critères de convergence, CVN, CVU, continuité et dérivation terme à terme",
-        en: "Convergence tests, normal & uniform convergence, continuity & term-by-term differentiation"
+        fr: "Convergence simple, CVN, CVU, continuité, intégration et dérivation terme à terme",
+        en: "Pointwise, normal & uniform convergence, continuity, integration & term-by-term differentiation"
       },
       sections: [
         {
           title: {
-            fr: "1. Séries numériques, convergence normale/uniforme et théorèmes d'interversion",
-            en: "1. Numerical Series, Normal/Uniform Convergence & Interchange Theorems"
+            fr: "1. Convergence normale, convergence uniforme et théorèmes d'interversion",
+            en: "1. Normal & Uniform Convergence and Interchange Theorems"
           },
           content: {
-            fr: "**Séries numériques :**\nOn s'appuie sur les séries de référence (géométrique $\\sum q^n$, Riemann $\\sum n^{-\\alpha}$ CV ssi $\\alpha > 1$, exponentielle $\\sum x^n/n!$), les équivalents à termes positifs, la convergence absolue ($\\sum |u_n|$ CV $\\implies \\sum u_n$ CV) et le critère spécial des séries alternées (CSSA).\n\n**Séries de fonctions $\\sum u_n$ sur un intervalle $I$ :**\n- **Convergence normale (CVN)** : $\\sum \\|u_n\\|_{\\infty, I} < +\\infty$. Elle entraîne la **convergence uniforme (CVU)** ($\\|R_N\\|_{\\infty, I} \\to 0$).\n- **Continuité** : si les $u_n$ sont continues et $\\sum u_n$ converge uniformément sur tout segment de $I$, alors $S = \\sum u_n$ est continue sur $I$.\n- **Intégration et dérivation** : sous CVU sur $[a, b]$, $\\int_a^b \\sum u_n = \\sum \\int_a^b u_n$. Si $\\sum u_n$ converge simplement et $\\sum u_n'$ converge uniformément sur tout segment, alors $S$ est $\\mathcal{C}^1$ et $S' = \\sum u_n'$.",
-            en: "**Numerical series:**\nKey tools: geometric, Riemann ($\\alpha > 1$), and exponential series, positive-term equivalents, absolute convergence, and Leibniz's alternating series test.\n\n**Series of functions $\\sum u_n$ on $I$:**\n- **Normal convergence (CVN):** $\\sum \\|u_n\\|_{\\infty, I} < +\\infty$, which implies **uniform convergence (CVU)**.\n- **Continuity, integration, differentiation:** CVU on compact subintervals preserves continuity and allows term-by-term integration; CVU of $\\sum u_n'$ (with pointwise convergence of $\\sum u_n$) yields $S \\in \\mathcal{C}^1$ and $S' = \\sum u_n'$."
+            fr: "**Suites et séries de fonctions sur un intervalle $I$ :**\n- **Convergence uniforme (CVU)** : $\\|f_n - f\\|_{\\infty, I} \\to 0$ (ou pour une série $\\|R_N\\|_{\\infty, I} \\to 0$).\n- **Convergence normale (CVN)** : $\\sum \\|u_n\\|_{\\infty, I} < +\\infty$. Elle entraîne la **convergence uniforme** sur $I$.\n- **Continuité** : si les $u_n$ sont continues et $\\sum u_n$ converge uniformément sur tout segment de $I$, alors $S = \\sum u_n$ est continue sur $I$.\n- **Intégration et dérivation** : sous CVU sur $[a, b]$, $\\int_a^b \\sum u_n = \\sum \\int_a^b u_n$. Si $\\sum u_n$ converge simplement et $\\sum u_n'$ converge uniformément sur tout segment, alors $S$ est $\\mathcal{C}^1$ et $S' = \\sum u_n'$.",
+            en: "**Sequences & series of functions on $I$:**\n- **Normal convergence (CVN):** $\\sum \\|u_n\\|_{\\infty, I} < +\\infty$, implying **uniform convergence (CVU)**.\n- **Continuity, integration, differentiation:** CVU on compact subintervals preserves continuity and allows term-by-term integration; CVU of $\\sum u_n'$ (with pointwise convergence of $\\sum u_n$) yields $S \\in \\mathcal{C}^1$ and $S' = \\sum u_n'$."
           },
           tip: {
             fr: "Pour étudier $\\sum u_n(x)$ sur $[0, +\\infty[$, si la CVN échoue près de $0$, teste la CVN sur $[a, +\\infty[$ pour tout $a > 0$ : cela suffit pour la régularité sur $]0, +\\infty[$ !",
@@ -1275,22 +1275,22 @@ window.CurriculumExt_PrepaSpe = [
     chapter: {
       id: "psi-integrales-param",
       title: {
-        fr: "Intégrales généralisées et intégrales à paramètre",
-        en: "Improper Integrals & Parametric Integrals"
+        fr: "Intégrales dépendant d'un paramètre (continuité et dérivation)",
+        en: "Parametric Integrals (Continuity & Differentiation)"
       },
       subtitle: {
-        fr: "Intégrabilité, critères de Riemann, TCD, continuité et dérivation sous le signe $\\int$",
-        en: "Integrability, Riemann criteria, DCT, continuity & differentiation under $\\int$"
+        fr: "Domination intégrable sur tout segment, continuité et règle de Leibniz sous le signe $\\int$",
+        en: "Local integrable domination, continuity & Leibniz differentiation under $\\int$"
       },
       sections: [
         {
           title: {
-            fr: "1. Intégrales généralisées, convergence dominée et intégrales à paramètre",
-            en: "1. Improper Integrals, Dominated Convergence & Parametric Integrals"
+            fr: "1. Continuité et dérivation d'une intégrale à paramètre $F(x) = \\int_I f(x, t)\\,dt$",
+            en: "1. Continuity & Differentiation of Parametric Integrals $F(x) = \\int_I f(x, t)\\,dt$"
           },
           content: {
-            fr: "**Intégrales de référence et intégrabilité :**\n- En $+\\infty$ : $\\int_1^{+\\infty} \\frac{dt}{t^{\\alpha}}$ CV $\\iff \\alpha > 1$ ; $\\int_0^{+\\infty} e^{-\\lambda t}\\,dt = \\frac{1}{\\lambda}$ ($\\lambda > 0$) ; $\\int_0^{+\\infty} t^n e^{-t}\\,dt = n!$.\n- En $0^+$ : $\\int_0^1 \\frac{dt}{t^{\\alpha}}$ CV $\\iff \\alpha < 1$.\n- Une fonction continue par morceaux $f$ est **intégrable** sur $I$ ssi $\\int_I |f(t)|\\,dt < +\\infty$ (la convergence absolue entraîne la convergence).\n\n**Convergence dominée (TCD) :**\nSi $f_n \\to f$ simplement sur $I$ et $|f_n(t)| \\le \\varphi(t)$ avec $\\varphi$ intégrable sur $I$, alors $\\lim_{n \\to +\\infty} \\int_I f_n(t)\\,dt = \\int_I f(t)\\,dt$.\n\n**Intégrales à paramètre $F(x) = \\int_I f(x, t)\\,dt$ :**\nUne hypothèse de domination intégrable $|f(x, t)| \\le \\varphi(t)$ assure la **continuité** de $F$ ; une domination $|\\partial_x f(x, t)| \\le \\psi(t)$ sur tout segment assure que $F$ est $\\mathcal{C}^1$ avec $F'(x) = \\int_I \\frac{\\partial f}{\\partial x}(x, t)\\,dt$.",
-            en: "**Reference integrals & integrability:**\n- At $+\\infty$: $\\int_1^{+\\infty} t^{-\\alpha}\\,dt$ converges iff $\\alpha > 1$; $\\int_0^{+\\infty} e^{-\\lambda t}\\,dt = 1/\\lambda$ ($\\lambda > 0$); $\\int_0^{+\\infty} t^n e^{-t}\\,dt = n!$.\n- At $0^+$: $\\int_0^1 t^{-\\alpha}\\,dt$ converges iff $\\alpha < 1$.\n\n**Dominated Convergence & Parametric Integrals:**\nDominating $|f_n(t)| \\le \\varphi(t) \\in L^1(I)$ lets limits pass inside $\\int_I$. Dominating $|f(x,t)| \\le \\varphi(t)$ gives continuity of $F(x) = \\int_I f(x,t)\\,dt$, and dominating $|\\partial_x f(x,t)| \\le \\psi(t)$ gives $F'(x) = \\int_I \\partial_x f(x,t)\\,dt$."
+            fr: "**Intégrales à paramètre $F(x) = \\int_I f(x, t)\\,dt$ :**\n- **Théorème de continuité** : si $x \\mapsto f(x, t)$ est continue sur $J$, $t \\mapsto f(x, t)$ continue par morceaux sur $I$, et si $|f(x, t)| \\le \\varphi(t)$ (domination intégrable sur tout segment $[a, b] \\subset J$), alors $F$ est continue sur $J$.\n- **Théorème de dérivation (Leibniz)** : si $x \\mapsto f(x, t)$ est de classe $\\mathcal{C}^1$ sur $J$, $t \\mapsto f(x, t)$ intégrable, et si $\\left|\\frac{\\partial f}{\\partial x}(x, t)\\right| \\le \\psi(t)$ intégrable (sur tout segment de $J$), alors $F$ est de classe $\\mathcal{C}^1$ sur $J$ et :\n$$F'(x) = \\int_I \\frac{\\partial f}{\\partial x}(x, t)\\,dt.$$",
+            en: "**Parametric Integrals:** Dominating $|f(x,t)| \\le \\varphi(t) \\in L^1(I)$ gives continuity of $F(x) = \\int_I f(x,t)\\,dt$, and dominating $|\\partial_x f(x,t)| \\le \\psi(t) \\in L^1(I)$ on compact subintervals gives $F \\in \\mathcal{C}^1$ with $F'(x) = \\int_I \\partial_x f(x,t)\\,dt$."
           },
           tip: {
             fr: "Ne confonds jamais les deux bornes de Riemann : en $0^+$ il faut $\\alpha < 1$, tandis qu'en $+\\infty$ il faut $\\alpha > 1$ !",
@@ -1423,22 +1423,22 @@ window.CurriculumExt_PrepaSpe = [
     chapter: {
       id: "psi-proba-discretes",
       title: {
-        fr: "Probabilités discrètes infinies et fonctions génératrices",
-        en: "Discrete Infinite Probability & Generating Functions"
+        fr: "Probabilités discrètes infinies (géométrique, Poisson et concentration)",
+        en: "Discrete Infinite Probability (Geometric, Poisson & Concentration)"
       },
       subtitle: {
-        fr: "Lois géométrique et de Poisson, espérance, variance, Markov, Bienaymé-Tchebychev et $G_X(t)$",
-        en: "Geometric & Poisson laws, expectation, variance, Markov, Chebyshev & PGF $G_X(t)$"
+        fr: "Lois géométrique et de Poisson, espérance, variance, Markov, Bienaymé-Tchebychev et LGN",
+        en: "Geometric & Poisson laws, expectation, variance, Markov, Chebyshev & Weak LLN"
       },
       sections: [
         {
           title: {
-            fr: "1. Variables aléatoires discrètes, lois usuelles, inégalités et $G_X(t)$",
-            en: "1. Discrete Random Variables, Classical Laws, Concentration Bounds & $G_X(t)$"
+            fr: "1. Variables aléatoires discrètes infinies, lois usuelles et inégalités de concentration",
+            en: "1. Infinite Discrete Random Variables, Classical Laws & Concentration Bounds"
           },
           content: {
-            fr: "**Lois discrètes infinies incontournables :**\n- **Loi géométrique** $X \\sim \\mathcal{G}(p)$ sur $\\mathbb{N}^*$ (rang du 1er succès) : $P(X = k) = p(1 - p)^{k-1}$, $P(X > k) = (1 - p)^k$, $\\mathbb{E}[X] = \\frac{1}{p}$, $V(X) = \\frac{1 - p}{p^2}$. Elle est **sans mémoire** : $P(X > n + k \\mid X > n) = P(X > k)$.\n- **Loi de Poisson** $X \\sim \\mathcal{P}(\\lambda)$ sur $\\mathbb{N}$ : $P(X = k) = e^{-\\lambda} \\frac{\\lambda^k}{k!}$, $\\mathbb{E}[X] = V(X) = \\lambda$.\n\n**Moments et inégalités de concentration :**\n$V(X) = \\mathbb{E}[X^2] - (\\mathbb{E}[X])^2$, $V(aX + b) = a^2 V(X)$, et si $X \\perp Y$, $V(X + Y) = V(X) + V(Y)$.\n- **Markov** ($X \\ge 0$) : $P(X \\ge a) \\le \\frac{\\mathbb{E}[X]}{a}$.\n- **Bienaymé-Tchebychev** : $P(|X - \\mathbb{E}[X]| \\ge \\varepsilon) \\le \\frac{V(X)}{\\varepsilon^2}$ (implique la loi faible des grands nombres).\n\n**Fonctions génératrices :**\nPour $X(\\Omega) \\subset \\mathbb{N}$, $G_X(t) = \\mathbb{E}[t^X] = \\sum_{n=0}^{+\\infty} P(X=n)t^n$ caractérise la loi de $X$, vérifie $G_X(1) = 1$, $G_X'(1) = \\mathbb{E}[X]$, et $G_{X+Y} = G_X G_Y$ si $X \\perp Y$.",
-            en: "**Key infinite discrete laws:**\n- **Geometric** $X \\sim \\mathcal{G}(p)$ on $\\mathbb{N}^*$: $P(X > k) = (1 - p)^k$, $\\mathbb{E}[X] = 1/p$, $V(X) = (1-p)/p^2$, memoryless property $P(X > n+k \\mid X > n) = P(X > k)$.\n- **Poisson** $X \\sim \\mathcal{P}(\\lambda)$ on $\\mathbb{N}$: $\\mathbb{E}[X] = V(X) = \\lambda$.\n\n**Moments, bounds & generating functions:**\n$V(X) = \\mathbb{E}[X^2] - \\mathbb{E}[X]^2$, $V(aX + b) = a^2 V(X)$. Markov ($P(X \\ge a) \\le \\mathbb{E}[X]/a$) and Chebyshev ($P(|X - \\mathbb{E}[X]| \\ge \\varepsilon) \\le V(X)/\\varepsilon^2$). The PGF $G_X(t) = \\sum P(X=n)t^n$ satisfies $G_X(1) = 1$, $G_X'(1) = \\mathbb{E}[X]$, and $G_{X+Y} = G_X G_Y$ for independent $X, Y$."
+            fr: "**Lois discrètes infinies incontournables :**\n- **Loi géométrique** $X \\sim \\mathcal{G}(p)$ sur $\\mathbb{N}^*$ (rang du 1er succès) : $P(X = k) = p(1 - p)^{k-1}$, $P(X > k) = (1 - p)^k$, $\\mathbb{E}[X] = \\frac{1}{p}$, $V(X) = \\frac{1 - p}{p^2}$. Elle est **sans mémoire** : $P(X > n + k \\mid X > n) = P(X > k)$.\n- **Loi de Poisson** $X \\sim \\mathcal{P}(\\lambda)$ sur $\\mathbb{N}$ : $P(X = k) = e^{-\\lambda} \\frac{\\lambda^k}{k!}$, $\\mathbb{E}[X] = V(X) = \\lambda$.\n\n**Moments et inégalités de concentration :**\n$V(X) = \\mathbb{E}[X^2] - (\\mathbb{E}[X])^2$, $V(aX + b) = a^2 V(X)$, et si $X \\perp Y$, $V(X + Y) = V(X) + V(Y)$.\n- **Markov** ($X \\ge 0$) : $P(X \\ge a) \\le \\frac{\\mathbb{E}[X]}{a}$.\n- **Bienaymé-Tchebychev** : $P(|X - \\mathbb{E}[X]| \\ge \\varepsilon) \\le \\frac{V(X)}{\\varepsilon^2}$ (implique la loi faible des grands nombres).",
+            en: "**Key infinite discrete laws:**\n- **Geometric** $X \\sim \\mathcal{G}(p)$ on $\\mathbb{N}^*$: $P(X > k) = (1 - p)^k$, $\\mathbb{E}[X] = 1/p$, $V(X) = (1-p)/p^2$, memoryless.\n- **Poisson** $X \\sim \\mathcal{P}(\\lambda)$ on $\\mathbb{N}$: $\\mathbb{E}[X] = V(X) = \\lambda$.\n- **Concentration bounds:** Markov $P(X \\ge a) \\le \\mathbb{E}[X]/a$ and Chebyshev $P(|X - \\mathbb{E}[X]| \\ge \\varepsilon) \\le V(X)/\\varepsilon^2$ (giving WLLN)."
           },
           tip: {
             fr: "Pour calculer $V(X)$ à partir de $G_X(t)$, utilise la formule $V(X) = G_X''(1) + G_X'(1) - (G_X'(1))^2$ car $G_X''(1) = \\mathbb{E}[X(X - 1)]$ !",

@@ -114,8 +114,8 @@ window.CURRICULUM_MPSI = {
         },
         {
           id: "mpsi-polynomes",
-          title: { fr: "Polynômes dans $\\mathbb{K}[X]$ et multiplicité des racines", en: "Polynomials in $\\mathbb{K}[X]$ & Root Multiplicity" },
-          subtitle: { fr: "Division euclidienne, ordre de multiplicité et relations coefficients-racines", en: "Euclidean division, multiplicity & Vieta's relations" },
+          title: { fr: "Polynômes dans $\\mathbb{K}[X]$ et fractions rationnelles", en: "Polynomials in $\\mathbb{K}[X]$ & Rational Functions" },
+          subtitle: { fr: "Division euclidienne, multiplicité des racines, Viète et éléments simples", en: "Euclidean division, multiplicity, Vieta & partial fractions" },
           sections: [
             {
               title: { fr: "1. Division euclidienne et multiplicité des racines", en: "1. Euclidean Division & Root Multiplicity" },

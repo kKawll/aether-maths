@@ -158,14 +158,14 @@ window.CurriculumExt_Lycee = [
     themeId: "term-analysis",
     chapter: {
       id: "term-continuite-trigo",
-      title: { fr: "Continuité, TVI et fonctions trigonométriques", en: "Continuity, IVT & Trigonometric Functions" },
-      subtitle: { fr: "Théorème des valeurs intermédiaires, suites $u_{n+1}=f(u_n)$, dérivées de $\\cos$ et $\\sin$", en: "Intermediate Value Theorem, fixed-point limits & trig derivatives" },
+      title: { fr: "Continuité et théorème des valeurs intermédiaires (TVI)", en: "Continuity & Intermediate Value Theorem (IVT)" },
+      subtitle: { fr: "Continuité en un point, corollaire du TVI (bijection) et suites $u_{n+1}=f(u_n)$", en: "Continuity, IVT bijection corollary & fixed-point sequences" },
       sections: [
         {
-          title: { fr: "1. Continuité, corollaire du TVI et trigonométrie", en: "1. Continuity, IVT Corollary & Trigonometry" },
+          title: { fr: "1. Continuité, corollaire du TVI et théorème du point fixe", en: "1. Continuity, IVT Corollary & Fixed-Point Theorem" },
           content: {
-            fr: "**Continuité et Théorème des Valeurs Intermédiaires (TVI) :**\n$f$ est **continue** en $a$ si $\\lim_{x\\to a} f(x) = f(a)$. Toute fonction dérivable sur $I$ y est continue.\n- **Corollaire du TVI (théorème de la bijection)** : si $f$ est **continue** et **strictement monotone** sur $[a, b]$, alors pour tout réel $k$ compris entre $f(a)$ et $f(b)$, l'équation $f(x) = k$ admet une **unique solution** dans $[a, b]$.\n- **Théorème du point fixe** : si $u_{n+1} = f(u_n)$ converge vers $\\ell$ et $f$ est continue en $\\ell$, alors **$f(\\ell) = \\ell$**.\n\n**Fonctions trigonométriques $\\cos$ et $\\sin$ :**\n- Périodiques de période $2\\pi$ ; $\\cos$ est paire, $\\sin$ est impaire ; $|\\cos x| \\le 1$, $|\\sin x| \\le 1$.\n- Dérivées : $(\\cos x)' = -\\sin x$, $(\\sin x)' = \\cos x$, et par composition :\n$$(\\cos(ax+b))' = -a\\sin(ax+b) \\quad ; \\quad (\\sin(ax+b))' = a\\cos(ax+b)$$",
-            en: "**Continuity & IVT:**\n$f$ is continuous at $a$ iff $\\lim_{x\\to a} f(x) = f(a)$. If $f$ is continuous and strictly monotone on $[a,b]$, $f(x)=k$ has a unique solution for every $k$ between $f(a)$ and $f(b)$. If $u_{n+1}=f(u_n) \\to \\ell$ with $f$ continuous at $\\ell$, then $f(\\ell)=\\ell$.\n\n**Trig derivatives:** $(\\cos(ax+b))' = -a\\sin(ax+b)$ and $(\\sin(ax+b))' = a\\cos(ax+b)$."
+            fr: "**Continuité et Théorème des Valeurs Intermédiaires (TVI) :**\n$f$ est **continue** en $a$ si $\\lim_{x\\to a} f(x) = f(a)$. Toute fonction dérivable sur $I$ y est continue.\n- **Corollaire du TVI (théorème de la bijection)** : si $f$ est **continue** et **strictement monotone** sur $[a, b]$, alors pour tout réel $k$ compris entre $f(a)$ et $f(b)$, l'équation $f(x) = k$ admet une **unique solution** dans $[a, b]$.\n- **Théorème du point fixe** : si $u_{n+1} = f(u_n)$ converge vers $\\ell$ et $f$ est continue en $\\ell$, alors **$f(\\ell) = \\ell$**.\n- **Image d'un intervalle** : l'image d'un segment $[a,b]$ par une fonction continue est un segment $[m, M]$ (la fonction est bornée et atteint ses bornes).",
+            en: "**Continuity & IVT:**\n$f$ is continuous at $a$ iff $\\lim_{x\\to a} f(x) = f(a)$. If $f$ is continuous and strictly monotone on $[a,b]$, $f(x)=k$ has a unique solution for every $k$ between $f(a)$ and $f(b)$. If $u_{n+1}=f(u_n) \\to \\ell$ with $f$ continuous at $\\ell$, then $f(\\ell)=\\ell$."
           },
           tip: {
             fr: "Pour rédiger le corollaire du TVI au Bac, cite systématiquement les 3 hypothèses : (1) **$f$ continue**, (2) **$f$ strictement monotone**, (3) **$k$ compris entre les bornes** !",
@@ -361,14 +361,14 @@ window.CurriculumExt_Lycee = [
     themeId: "exp-arithmetique",
     chapter: {
       id: "exp-premiers-graphes",
-      title: { fr: "Nombres premiers, petit théorème de Fermat et graphes", en: "Prime Numbers, Fermat's Little Theorem & Graphs" },
-      subtitle: { fr: "Décomposition primaire, $a^{p-1} \\equiv 1 \\pmod p$, degrés et puissances de matrices d'adjacence", en: "Prime factorization, Fermat's Little Theorem, degrees & adjacency matrix powers" },
+      title: { fr: "Nombres premiers et petit théorème de Fermat", en: "Prime Numbers & Fermat's Little Theorem" },
+      subtitle: { fr: "Décomposition primaire, nombre de diviseurs et $a^{p-1} \\equiv 1 \\pmod p$", en: "Prime factorization, divisor count & Fermat's Little Theorem" },
       sections: [
         {
-          title: { fr: "1. Nombres premiers, Fermat et théorie des graphes", en: "1. Primes, Fermat's Little Theorem & Graph Theory" },
+          title: { fr: "1. Nombres premiers, décomposition et petit théorème de Fermat", en: "1. Primes, Factorization & Fermat's Little Theorem" },
           content: {
-            fr: "**Nombres premiers et petit théorème de Fermat :**\nTout entier $n \\ge 2$ se décompose de manière unique en produit de facteurs premiers $n = \\prod p_i^{\\alpha_i}$ ; son nombre de diviseurs positifs vaut $\\prod (\\alpha_i + 1)$. Pour tester si $n$ est premier, il suffit de tester les diviseurs premiers $p \\le \\sqrt{n}$.\n- **Petit théorème de Fermat** : si $p$ est premier, alors pour tout $a \\in \\mathbb{Z}$, $a^p \\equiv a \\pmod p$ ; si de plus $p \\nmid a$, alors :\n$$a^{p-1} \\equiv 1 \\pmod p$$\n\n**Graphes et matrices d'adjacence :**\nUn graphe $G = (V, E)$ est décrit par ses sommets et ses arêtes.\n- **Lemme des poignées de main** (graphe non orienté) : $\\sum_{v \\in V} \\deg(v) = 2|E|$. Le graphe complet $K_n$ possède $\\frac{n(n-1)}{2}$ arêtes.\n- **Matrice d'adjacence $A$** : le coefficient $(i, j)$ de **$A^k$** donne exactement le **nombre de chemins de longueur $k$** allant du sommet $i$ au sommet $j$.",
-            en: "**Primes & Fermat's Little Theorem:**\nUnique factorization $n = \\prod p_i^{\\alpha_i}$ gives $\\prod(\\alpha_i+1)$ positive divisors. If $p$ is prime and $p \\nmid a$, then $a^{p-1} \\equiv 1 \\pmod p$.\n\n**Graphs & Adjacency Matrices:**\nHandshaking lemma: $\\sum \\deg(v) = 2|E|$, and $K_n$ has $\\binom{n}{2}$ edges. Entry $(i,j)$ of $A^k$ counts the number of walks of length $k$ from vertex $i$ to vertex $j$."
+            fr: "**Nombres premiers et décomposition en facteurs premiers :**\nTout entier $n \\ge 2$ se décompose de manière unique (à l'ordre près) en produit de facteurs premiers $n = \\prod p_i^{\\alpha_i}$ ; son nombre de diviseurs positifs vaut $\\prod (\\alpha_i + 1)$. Pour tester si $n$ est premier, il suffit de tester les diviseurs premiers $p \\le \\sqrt{n}$. Il existe une infinité de nombres premiers (théorème d'Euclide).\n\n**Petit théorème de Fermat :**\nSi $p$ est premier, alors pour tout $a \\in \\mathbb{Z}$, $a^p \\equiv a \\pmod p$ ; si de plus $p \\nmid a$, alors :\n$$a^{p-1} \\equiv 1 \\pmod p$$\nCe théorème est au cœur du chiffrement RSA et du calcul rapide de grandes puissances modulaires.",
+            en: "**Primes & Fermat's Little Theorem:**\nUnique factorization $n = \\prod p_i^{\\alpha_i}$ gives $\\prod(\\alpha_i+1)$ positive divisors. If $p$ is prime and $p \\nmid a$, then $a^{p-1} \\equiv 1 \\pmod p$."
           },
           tip: {
             fr: "Pour calculer $a^N \\pmod p$ quand $p$ est premier et $p \\nmid a$, réduis d'abord l'exposant $N$ modulo **$p - 1$** (et non modulo $p$ !).",

@@ -399,8 +399,8 @@ window.CURRICULUM_EXPERTES = {
       chapters: [
         {
           id: "exp-matrices-markov",
-          title: { fr: "Calcul matriciel et chaînes de Markov", en: "Matrix Algebra & Markov Chains" },
-          subtitle: { fr: "Produit matriciel, déterminant $2\\times 2$, inverse et état stable", en: "Matrix multiplication, $2\\times 2$ determinant, inverse & steady state" },
+          title: { fr: "Calcul matriciel et systèmes linéaires", en: "Matrix Algebra & Linear Systems" },
+          subtitle: { fr: "Produit matriciel, déterminant $2\\times 2$, inverse et résolution $AX = B$", en: "Matrix multiplication, $2\\times 2$ determinant, inverse & $AX = B$" },
           sections: [
             {
               title: { fr: "1. Matrices $2 \\times 2$, déterminant et inverse", en: "1. $2 \\times 2$ Matrices, Determinant & Inverse" },

@@ -431,14 +431,14 @@ window.CurriculumExt_V13 = [
     themeId: "mpsi-analyse",
     chapter: {
       id: "mpsi-edo-fractions",
-      title: { fr: "Équations différentielles linéaires et fractions rationnelles", en: "Linear ODEs & Partial Fraction Decomposition" },
-      subtitle: { fr: "EDO ordre 1 & 2, variation de la constante et décomposition en éléments simples dans $\\mathbb{R}(X)$", en: "1st/2nd-order linear ODEs, variation of parameters & partial fractions" },
+      title: { fr: "Équations différentielles linéaires (ordres 1 et 2)", en: "Linear Differential Equations (1st & 2nd Order)" },
+      subtitle: { fr: "EDO d'ordre 1 (variation de la constante) et d'ordre 2 à coefficients constants", en: "1st-order ODEs (variation of parameters) & 2nd-order constant-coefficient ODEs" },
       sections: [
         {
-          title: { fr: "1. EDO linéaires (ordres 1 & 2) et décomposition en éléments simples", en: "1. Linear ODEs & Partial Fractions" },
+          title: { fr: "1. Résolution des EDO linéaires d'ordres 1 et 2", en: "1. Solving 1st & 2nd-Order Linear ODEs" },
           content: {
-            fr: "**EDO d'ordre 1 : $y' + a(x)y = b(x)$ :**\nSolutions homogènes $y_h(x) = C e^{-A(x)}$ (où $A' = a$). Solution particulière par **variation de la constante** : $y_p(x) = C(x)e^{-A(x)}$ donne $C'(x) = b(x)e^{A(x)}$.\n\n**Décomposition en éléments simples (DES) :**\nPour $F(X) = \\frac{P(X)}{(X-a)(X-b)}$ ($\\deg P < 2$, $a \\neq b$), on écrit $F(X) = \\frac{\\alpha}{X-a} + \\frac{\\beta}{X-b}$ et on obtient $\\alpha$ par **multiplication par $(X-a)$ puis évaluation en $a$** : $\\alpha = \\frac{P(a)}{a - b}$ !",
-            en: "**1st-order ODE:** $y_h = C e^{-A(x)}$, particular via variation of parameters. **Partial fractions:** cover-up rule gives $\\alpha = P(a)/(a-b)$."
+            fr: "**EDO linéaire d'ordre 1 : $y' + a(x)y = b(x)$ :**\nLes solutions de l'équation homogène $y' + a(x)y = 0$ sont $y_h(x) = C e^{-A(x)}$ (où $A$ est une primitive de $a$). On trouve une solution particulière par **variation de la constante** : en posant $y_p(x) = C(x)e^{-A(x)}$, on obtient $C'(x) = b(x)e^{A(x)}$.\n\n**EDO linéaire d'ordre 2 à coefficients constants : $ay'' + by' + cy = d(x)$ :**\nOn résout l'équation caractéristique $ar^2 + br + c = 0$ de discriminant $\\Delta = b^2 - 4ac$ :\n- $\\Delta > 0$ : $y_h(x) = C_1 e^{r_1 x} + C_2 e^{r_2 x}$.\n- $\\Delta = 0$ : $y_h(x) = (C_1 x + C_2) e^{r_0 x}$.\n- $\\Delta < 0$ ($r = \\alpha \\pm i\\beta$) : $y_h(x) = e^{\\alpha x}(C_1\\cos(\\beta x) + C_2\\sin(\\beta x))$.",
+            en: "**1st-order linear ODE:** $y_h = Ce^{-A(x)}$, particular solution via variation of parameters ($C'(x) = b(x)e^{A(x)}$). **2nd-order constant-coefficient ODE:** solve $ar^2+br+c=0$."
           },
           tip: { fr: "Pour la DES d'une fraction dont $\\deg P \\ge \\deg Q$, commence TOUJOURS par la **division euclidienne** pour extraire la partie entière !", en: "Always extract the polynomial part via Euclidean division first when $\\deg P \\ge \\deg Q$!" },
           formula: "$$y_h(x) = C e^{-A(x)} \\quad ; \\quad \\frac{1}{(X-a)(X-b)} = \\frac{1}{a-b}\\left(\\frac{1}{X-a} - \\frac{1}{X-b}\\right)$$",
@@ -478,14 +478,14 @@ window.CurriculumExt_V13 = [
     themeId: "pcsi-proba",
     chapter: {
       id: "pcsi-logique-denombrement",
-      title: { fr: "Logique, ensembles, applications et dénombrement", en: "Logic, Sets, Maps & Combinatorics" },
-      subtitle: { fr: "Raisonnements, bijections, $\\binom{n}{k}$, formule du binôme de Newton et Pascal", en: "Proofs, bijections, binomial coefficients & Pascal's formula" },
+      title: { fr: "Logique, ensembles et applications", en: "Logic, Sets & Maps" },
+      subtitle: { fr: "Quantificateurs, raisonnements (récurrence, absurde), injection, surjection, bijection et relations", en: "Quantifiers, proof techniques, injectivity, surjectivity, bijections & relations" },
       sections: [
         {
-          title: { fr: "1. Applications, dénombrement et binôme de Newton", en: "1. Maps, Combinatorics & Binomial Theorem" },
+          title: { fr: "1. Raisonnements logiques, ensembles et applications", en: "1. Logical Proofs, Sets & Maps" },
           content: {
-            fr: "**Cardinaux et binôme de Newton :**\nPour un ensemble fini $E$ de cardinal $n$ : $|\\mathcal{P}(E)| = 2^n$, nombre de $k$-parties $= \\binom{n}{k} = \\frac{n!}{k!(n-k)!}$, et formule du binôme :\n$$(a + b)^n = \\sum_{k=0}^n \\binom{n}{k} a^k b^{n-k} \\implies \\sum_{k=0}^n \\binom{n}{k} = 2^n.$$",
-            en: "**Combinatorics:** $|\\mathcal{P}(E)| = 2^n$, $k$-subsets $= \\binom{n}{k}$, binomial theorem $(a+b)^n = \\sum_{k=0}^n \\binom{n}{k} a^k b^{n-k}$."
+            fr: "**Logique et quantificateurs :**\nLa négation de $\\forall x \\in E,\\; P(x)$ est $\\exists x \\in E,\\; \\neg P(x)$. L'implication $P \\implies Q$ équivaut à sa contraposée $\\neg Q \\implies \\neg P$ et à $(\\neg P) \\lor Q$.\n\n**Applications $f : E \\to F$ :**\n- **Injective** : $f(x) = f(y) \\implies x = y$ (au plus un antécédent).\n- **Surjective** : $\\forall y \\in F,\\; \\exists x \\in E,\\; f(x) = y$ (au moins un antécédent).\n- **Bijective** : injective et surjective (admet une réciproque $f^{-1}$ telle que $f \\circ f^{-1} = \\text{id}_F$ et $f^{-1} \\circ f = \\text{id}_E$).",
+            en: "**Logic & Maps:** Negating quantifiers, contrapositive, injectivity, surjectivity, bijectivity, and inverse map $f^{-1}$."
           },
           tip: { fr: "Identité réflexe en PCSI : $k\\binom{n}{k} = n\\binom{n-1}{k-1}$ permet de calculer $\\sum_{k=0}^n k\\binom{n}{k} = n 2^{n-1}$ en une ligne !", en: "$k\\binom{n}{k} = n\\binom{n-1}{k-1}$ immediately gives $\\sum k\\binom{n}{k} = n 2^{n-1}$!" },
           formula: "$$(a+b)^n = \\sum_{k=0}^n \\binom{n}{k} a^k b^{n-k} \\quad ; \\quad k\\binom{n}{k} = n\\binom{n-1}{k-1}$$",
@@ -715,14 +715,14 @@ window.CurriculumExt_V13 = [
     themeId: "pc-algebre",
     chapter: {
       id: "pc-isometries-lgn",
-      title: { fr: "Endomorphismes orthogonaux (isométries) et loi des grands nombres", en: "Orthogonal Endomorphisms & Law of Large Numbers" },
-      subtitle: { fr: "Groupe orthogonal $O_n(\\mathbb{R})$, rotations 2D/3D, Bienaymé-Tchebychev et LGN", en: "Orthogonal group $O_n(\\mathbb{R})$, 2D/3D rotations & Weak LLN" },
+      title: { fr: "Endomorphismes orthogonaux (isométries) et matrices orthogonales", en: "Orthogonal Endomorphisms & Orthogonal Matrices" },
+      subtitle: { fr: "Groupe orthogonal $O_n(\\mathbb{R})$, $SO_n(\\mathbb{R})$, rotations 2D/3D et réflexions", en: "Orthogonal group $O_n(\\mathbb{R})$, $SO_n(\\mathbb{R})$, 2D/3D rotations & reflections" },
       sections: [
         {
-          title: { fr: "1. Isométries vectorielles $O_n(\\mathbb{R})$ et loi faible des grands nombres", en: "1. Orthogonal Group $O_n(\\mathbb{R})$ & Weak LLN" },
+          title: { fr: "1. Isométries vectorielles $O_n(\\mathbb{R})$, rotations et réflexions", en: "1. Orthogonal Group $O_n(\\mathbb{R})$, Rotations & Reflections" },
           content: {
-            fr: "**Groupe orthogonal $O_n(\\mathbb{R})$ :**\n$P \\in O_n(\\mathbb{R}) \\iff P^T P = I_n \\iff \\|PX\\| = \\|X\\|$. On a $\\det(P) = \\pm 1$ ($SO_n$ : isométries directes, $\\det = +1$). En dimension $3$, une rotation d'angle $\\theta$ vérifie $\\text{Tr}(R) = 1 + 2\\cos\\theta$.\n\n**Loi faible des grands nombres (via Bienaymé-Tchebychev) :**\nPour $(X_k)$ iid d'espérance $m$ et variance $\\sigma^2$, $P(|\\bar{X}_n - m| \\ge \\varepsilon) \\le \\frac{\\sigma^2}{n\\varepsilon^2} \\to 0$.",
-            en: "**Orthogonal group:** $P^T P = I_n$, $\\det P = \\pm 1$, 3D rotation trace $1+2\\cos\\theta$. **WLLN:** $P(|\\bar{X}_n - m| \\ge \\varepsilon) \\le \\sigma^2/(n\\varepsilon^2) \\to 0$."
+            fr: "**Groupe orthogonal $O_n(\\mathbb{R})$ :**\nUne matrice $P \\in \\mathcal{M}_n(\\mathbb{R})$ est orthogonale ssi $P^T P = I_n$ (soit $P^{-1} = P^T$), ce qui équivaut à ce que ses colonnes forment une base orthonormée ou que $\\|PX\\| = \\|X\\|$ pour tout $X$. On a $\\det(P) = \\pm 1$ ($SO_n(\\mathbb{R})$ : isométries directes, $\\det = +1$).\n\n**Classification en dimensions 2 et 3 :**\n- En dimension $2$ : $SO_2(\\mathbb{R})$ = rotations d'angle $\\theta$ ; $O_2 \\setminus SO_2$ = réflexions orthogonales ($\\text{Tr} = 0, \\det = -1$).\n- En dimension $3$ : toute matrice de $SO_3(\\mathbb{R})$ est une rotation autour d'un axe dirigé par $\\ker(R - I_3)$, d'angle $\\theta$ vérifiant $\\text{Tr}(R) = 1 + 2\\cos\\theta$.",
+            en: "**Orthogonal group:** $P^T P = I_n$, $\\det P = \\pm 1$. In 2D: rotations ($\\det=+1$) and reflections ($\\det=-1, \\text{Tr}=0$). In 3D: rotations satisfy $\\text{Tr}(R) = 1 + 2\\cos\\theta$."
           },
           tip: { fr: "En dimension $2$, toute matrice orthogonale directe est une rotation $\\begin{pmatrix}\\cos\\theta&-\\sin\\theta\\\\\\sin\\theta&\\cos\\theta\\end{pmatrix}$, et toute orthogonale indirecte ($\\det = -1$) est une **réflexion** de trace nulle !", en: "In 2D, $\\det = -1$ orthogonal matrices are always reflections with trace $0$!" },
           formula: "$$P^T P = I_n \\; ; \\; \\text{Tr}(R_{\\theta}^{3D}) = 1 + 2\\cos\\theta \\; ; \\; P(|\\bar{X}_n - m| \\ge \\varepsilon) \\le \\frac{\\sigma^2}{n\\varepsilon^2}$$",
@@ -761,14 +761,14 @@ window.CurriculumExt_V13 = [
     themeId: "psi-analyse",
     chapter: {
       id: "psi-series-integrales-cvd",
-      title: { fr: "Séries numériques, intégrales impropres et convergence dominée", en: "Numerical Series, Improper Integrals & DCT" },
-      subtitle: { fr: "Comparaison série-intégrale, séries alternées (CSSA), Riemann et TCD", en: "Integral test, alternating series (CSSA), Riemann & DCT" },
+      title: { fr: "Intégrales généralisées et théorème de convergence dominée", en: "Improper Integrals & Dominated Convergence Theorem" },
+      subtitle: { fr: "Critères de Riemann, intégrabilité, comparaison et théorème de convergence dominée (TCD)", en: "Riemann tests, integrability, comparison & Dominated Convergence Theorem" },
       sections: [
         {
-          title: { fr: "1. Séries numériques, comparaison série-intégrale et TCD", en: "1. Series, Integral Comparison & DCT" },
+          title: { fr: "1. Intégrales sur un intervalle quelconque et convergence dominée", en: "1. Improper Integrals & Dominated Convergence" },
           content: {
-            fr: "**Séries numériques et intégrales impropres :**\n- **Comparaison série-intégrale** (pour $f$ continue, positive, décroissante sur $[1,+\\infty[$) : $\\sum f(n)$ et $\\int_1^{+\\infty} f(t)\\,dt$ sont de **même nature**.\n- **CSSA** : si $(a_n)$ est positive, décroissante vers $0$, alors $\\sum (-1)^n a_n$ converge et $|R_N| \\le a_{N+1}$.\n- **TCD** : si $f_n \\to f$ simplement et $|f_n| \\le \\varphi \\in L^1(I)$, alors $\\lim \\int_I f_n = \\int_I f$.",
-            en: "**Integral test:** For positive decreasing $f$, $\\sum f(n)$ and $\\int_1^{+\\infty} f$ have the same nature. **CSSA:** $|R_N| \\le a_{N+1}$. **DCT:** $|f_n| \\le \\varphi \\in L^1 \\implies \\lim \\int f_n = \\int f$."
+            fr: "**Intégrales généralisées (Riemann et intégrabilité) :**\n- En $+\\infty$ : $\\int_1^{+\\infty} \\frac{dt}{t^\\alpha}$ converge $\\iff \\alpha > 1$. En $0^+$ : $\\int_0^1 \\frac{dt}{t^\\alpha}$ converge $\\iff \\alpha < 1$.\n- Une fonction $f$ continue par morceaux sur $I$ est **intégrable** sur $I$ ssi $\\int_I |f(t)|\\,dt < +\\infty$ (critères de comparaison et d'équivalents pour fonctions positives).\n\n**Théorème de Convergence Dominée (TCD) :**\nSi $f_n \\to f$ simplement sur $I$ et s'il existe une fonction $\\varphi$ intégrable sur $I$ telle que $|f_n| \\le \\varphi$ pour tout $n$, alors $\\lim_{n\\to+\\infty} \\int_I f_n(t)\\,dt = \\int_I f(t)\\,dt$.",
+            en: "**Improper integrals:** Riemann tests at $+\\infty$ ($\\alpha > 1$) and $0^+$ ($\\alpha < 1$), integrability, and Dominated Convergence Theorem ($|f_n| \\le \\varphi \\in L^1 \\implies \\lim \\int f_n = \\int f$)."
           },
           tip: { fr: "Pour une série à termes de signe quelconque, teste d'abord la **convergence absolue** $\\sum |u_n|$ ; si elle échoue, utilise le CSSA ou un développement asymptotique !", en: "Test absolute convergence first; if it fails, try alternating series (CSSA) or asymptotic expansion!" },
           formula: "$$\\sum f(n) \\text{ cv} \\iff \\int_1^{+\\infty} f(t)\\,dt \\text{ cv} \\quad ; \\quad |R_N| \\le a_{N+1} \\; (\\text{CSSA})$$",

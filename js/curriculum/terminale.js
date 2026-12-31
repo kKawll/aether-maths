@@ -385,8 +385,8 @@ window.CURRICULUM_TERMINALE = {
         },
         {
           id: "term-integrales",
-          title: { fr: "Primitives, équations différentielles et intégrales", en: "Antiderivatives, ODEs & Integrals" },
-          subtitle: { fr: "Calcul intégral, aire sous la courbe et $y' = ay + b$", en: "Definite integrals, area under curves & $y' = ay + b$" },
+          title: { fr: "Calcul intégral et aires sous la courbe", en: "Definite Integrals & Areas Under Curves" },
+          subtitle: { fr: "Intégrale d'une fonction continue, IPP, relation de Chasles et valeur moyenne", en: "Definite integrals, IBP, Chasles relation & average value" },
           sections: [
             {
               title: { fr: "1. Primitives et calcul intégral", en: "1. Antiderivatives & Definite Integrals" },
@@ -812,8 +812,8 @@ window.CURRICULUM_TERMINALE = {
       chapters: [
         {
           id: "term-binomiale",
-          title: { fr: "Loi binomiale et loi des grands nombres", en: "Binomial Distribution & Law of Large Numbers" },
-          subtitle: { fr: "Schéma de Bernoulli, $\\mathcal{B}(n, p)$, espérance et variance", en: "Bernoulli trials, $\\mathcal{B}(n, p)$, mean & variance" },
+          title: { fr: "Schéma de Bernoulli et loi binomiale", en: "Bernoulli Trials & Binomial Distribution" },
+          subtitle: { fr: "Succession d'épreuves indépendantes, $\\mathcal{B}(n, p)$, espérance et variance", en: "Independent Bernoulli trials, $\\mathcal{B}(n, p)$, mean & variance" },
           sections: [
             {
               title: { fr: "1. Loi binomiale $\\mathcal{B}(n, p)$", en: "1. Binomial Distribution $\\mathcal{B}(n, p)$" },
