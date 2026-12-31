@@ -1,8 +1,14 @@
-# AetherMaths — v1.0
+# AetherMaths — v1.1 (PWA PC & Mobile)
 
-Application web d'apprentissage des **Mathématiques** conforme au programme français, de la **Seconde jusqu'aux Classes Préparatoires (MPSI, PCSI, MP, PC, PSI)**, avec rendu **LaTeX (KaTeX)** intégral.
+Application web installable (**PWA**) d'apprentissage des **Mathématiques** conforme au programme français, de la **Seconde jusqu'aux Classes Préparatoires (MPSI, PCSI, MP, PC, PSI)**, avec rendu **LaTeX (KaTeX)** intégral et **mode hors-ligne**.
 
 🌐 **Version en ligne (GitHub Pages)** : https://kkawll.github.io/aether-maths/
+
+## Installer comme application (PC & Mobile)
+- **PC (Chrome / Edge)** : ouvre https://kkawll.github.io/aether-maths/ puis clique sur l'icône **Installer** dans la barre d'adresse (ou via **Paramètres ⚙ → Installer l'application**).
+- **Android (Chrome)** : ouvre le lien puis **Menu ⋮ → Installer l'application**.
+- **iPhone / iPad (Safari)** : ouvre le lien puis **Partager → Sur l'écran d'accueil**.
+- **Mode hors-ligne** : une fois ouverte une première fois, l'appli fonctionne même sans connexion internet grâce au Service Worker (`sw.js`).
 
 ## Fonctionnalités principales (v1.0)
 - **Programme complet (39 chapitres)** :
